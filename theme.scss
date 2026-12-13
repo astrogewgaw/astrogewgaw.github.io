@@ -45,7 +45,6 @@ $link-hover-color: shift-color($link-color, $link-shade-percentage) !default;
     text-align: right;
     font-size: 0.9em;
     color: darken($body-color, 35%);
-    white-space: nowrap;
   }
 
   @media (max-width: 576px) {

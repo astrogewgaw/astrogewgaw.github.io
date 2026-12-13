@@ -1,0 +1,10 @@
+# Shared front matter for cv.qmd (full CV) and cv-short.qmd (short CV).
+date: today
+date-format: "D MMMM YYYY"
+cv:
+  name: Ujjwal Panda
+  contacts:
+    - "**GitHub:** [https://github.com/astrogewgaw](https://github.com/astrogewgaw/)"
+    - "**Personal Website:** [https://astrogewgaw.com](https://astrogewgaw.com)"
+    - "**Institute Website:** [https://www.ncra.tifr.res.in/people/369](https://www.ncra.tifr.res.in/people/369)"
+    - "**Email:** [upanda@ncra.tifr.res.in](mailto:upanda@ncra.tifr.res.in), [ujjwalpanda97@gmail.com](mailto:ujjwalpanda97@gmail.com)"

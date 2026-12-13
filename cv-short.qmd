@@ -1,0 +1,55 @@
+---
+title: Curriculum vitae (short)
+metadata-files:
+  - _cv.yml
+cv-form: short
+format:
+  cv-typst:
+    output-file: cv-short.pdf
+---
+
+<!--
+The short CV: the same text as the full CV (cv.qmd), with less of it.
+Entries marked `short: true` in data/*.yml are included in full; talks and
+observing proposals are listed one per line.
+-->
+
+# Executive summary
+
+I am a PhD researcher with over three years of experience in fast radio burst (FRB) and pulsar science, specialising in software development for time-domain astronomy using high-performance computing and artificial intelligence. I have designed and deployed more than ten software packages and pipelines in Python, C, and C++, operating continuously (24/7) at the GMRT to enable commensal FRB searches with SPOTLIGHT, and detailed analysis of newly discovered FRBs and pulsars. As a core member of the SPOTLIGHT and GHRSS transient survey teams, I contributed in both scientific and technical roles, with pipeline developments leading to the discovery of six pulsars and three peer-reviewed publications.
+
+# Education
+
+{{< cv education >}}
+
+# Research Experience
+
+{{< cv experience >}}
+
+# Publications in Journals & Astronomer's Telegrams (ATels)
+
+{{< cv publications >}}
+
+# Attending Schools and Conferences
+
+{{< cv talks types="Talk,Poster" >}}
+
+# Organising Schools and Workshops
+
+{{< cv talks types="Organised" >}}
+
+# Observing proposals submitted
+
+Submitted as PI:
+
+{{< cv proposals role=pi >}}
+
+# Software Development
+
+I have extensive experience coding in the following languages: **Python**, **C**, **C++**, **Julia**, **Go**, **Rust**, **MATLAB**, and **Bash**. As a software developer, I have made the following packages and pipelines:
+
+{{< cv software >}}
+
+# Positions of Responsibility
+
+{{< cv positions >}}

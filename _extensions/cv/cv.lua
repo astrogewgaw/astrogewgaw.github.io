@@ -1,19 +1,22 @@
 -- cv.lua: the {{< cv SECTION >}} shortcode.
 --
--- Reads data/SECTION.yml from the project root and renders it as CV entries:
--- HTML <div>s (styled in theme.scss) or calls to cv-entry() from the Typst template.
+-- Reads data/SECTION.yml from the project root and renders it for the CV, as HTML
+-- <div>s (styled in theme.scss) or as calls to cv-entry() from the Typst template.
+--
+-- The document's `cv-form` metadata picks the form:
+--   long  (default) every entry, in the CV's original wording;
+--   short           a compact selection (entries marked `short: true`, compact lines).
+-- Neither form rewords anything: the short form only leaves things out.
 --
 -- Usage:
---   {{< cv education >}}  {{< cv experience >}}  {{< cv visits >}}
---   {{< cv positions >}}  {{< cv software >}}     {{< cv students >}}
---   {{< cv publications kind=refereed >}}   (refereed | preprint | proceedings | atel)
---   {{< cv talks types="Talk,Poster" >}}     (filter on the `type` field)
---   {{< cv proposals role=pi >}}             (pi | coi)
+--   {{< cv education >}}  {{< cv experience >}}  {{< cv visits >}}  {{< cv positions >}}
+--   {{< cv software >}}   {{< cv students >}}    {{< cv publications >}}
+--   {{< cv talks types="Talk,Poster" >}}   (filter on the `type` field)
+--   {{< cv proposals role=pi >}}           (pi | coi)
 
 local stringify = pandoc.utils.stringify
 
 local MONTHS = { "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec" }
-local PUBLICATION_ORDER = { "refereed", "preprint", "proceedings", "atel" }
 
 local function is_typst()
   return quarto.doc.is_format("typst")
@@ -46,10 +49,15 @@ local function str(value)
   return s ~= "" and s or nil
 end
 
+local function truthy(value)
+  local s = str(value)
+  return s == "true" or s == "yes"
+end
+
 -- Coerce a metadata value to Inlines.
 local function inlines(value)
   if value == nil then
-    return nil
+    return pandoc.Inlines({})
   end
   local t = pandoc.utils.type(value)
   if t == "Inlines" then
@@ -62,9 +70,6 @@ end
 
 -- Coerce a metadata value to Blocks (a single paragraph for inline values).
 local function blocks(value)
-  if value == nil then
-    return nil
-  end
   if pandoc.utils.type(value) == "Blocks" then
     return value
   end
@@ -92,11 +97,12 @@ local function linked(content, url)
   return pandoc.Inlines(content)
 end
 
+-- Concatenate strings and Inlines into one Inlines.
 local function concat(...)
   local out = pandoc.Inlines({})
   for _, part in ipairs({ ... }) do
     if type(part) == "string" then
-      out:insert(pandoc.Str(part))
+      out:extend(pandoc.Inlines(part))
     elseif part then
       out:extend(part)
     end
@@ -114,7 +120,7 @@ local function entry(head, body, date)
   if body then
     content:extend(body)
   end
-  local date_inlines = date and pandoc.Inlines({ pandoc.Str(date) }) or nil
+  local date_inlines = date and pandoc.Inlines(date) or nil
   if is_typst() then
     local d = date_inlines and to_typst({ pandoc.Plain(date_inlines) }) or ""
     return pandoc.RawBlock("typst", "#cv-entry(date: [" .. d .. "])[\n" .. to_typst(content) .. "\n]")
@@ -126,11 +132,12 @@ local function entry(head, body, date)
   return pandoc.Div(parts, pandoc.Attr("", { "cv-entry" }))
 end
 
-local function section(items)
-  if is_typst() then
-    return items
+local function bullets(list)
+  local items = {}
+  for _, inl in ipairs(list) do
+    items[#items + 1] = { pandoc.Plain(inl) }
   end
-  return pandoc.Blocks({ pandoc.Div(items, pandoc.Attr("", { "cv-section" })) })
+  return pandoc.BulletList(items)
 end
 
 local function list_of(data)
@@ -142,54 +149,74 @@ local function list_of(data)
 end
 
 -- Sections ---------------------------------------------------------------------
+-- Each renderer gets (data, kwargs, short) and returns Blocks.
 
 local render = {}
 
 function render.education(data)
   local out = pandoc.Blocks({})
   for _, e in ipairs(list_of(data)) do
-    local head = concat({ pandoc.Strong(inlines(e.degree)) }, ", ", inlines(e.institution))
-    out:insert(entry(head, e.details and blocks(e.details), str(e.date)))
+    out:insert(entry(inlines(e.text)))
   end
   return out
 end
 
-function render.experience(data)
+function render.experience(data, _, short)
   local out = pandoc.Blocks({})
   for _, e in ipairs(list_of(data)) do
-    local head = concat({ pandoc.Strong(inlines(e.title)) }, { pandoc.LineBreak() }, { pandoc.Emph(inlines(e.org)) })
-    out:insert(entry(head, e.details and blocks(e.details), str(e.date)))
+    local head = concat({ pandoc.Strong(inlines(e.title)) }, { pandoc.LineBreak() }, inlines(e.org))
+    local body = nil
+    if e.details and (not short or truthy(e.short)) then
+      body = blocks(e.details)
+    end
+    out:insert(entry(head, body, str(e.date)))
   end
   return out
 end
 
 function render.visits(data)
-  local out = pandoc.Blocks({})
-  for _, e in ipairs(list_of(data)) do
-    local head = linked({ pandoc.Strong(inlines(e.title)) }, e.url)
-    out:insert(entry(head, e.details and blocks(e.details), str(e.date)))
-  end
-  return out
-end
-
-function render.positions(data)
-  local out = pandoc.Blocks({})
-  for _, e in ipairs(list_of(data)) do
-    out:insert(entry(inlines(e.title), nil, str(e.date)))
-  end
-  return out
-end
-
-function render.software(data)
   local items = {}
   for _, e in ipairs(list_of(data)) do
-    local name = linked({ pandoc.Strong({ pandoc.Code(str(e.title)) }) }, e.path)
-    items[#items + 1] = { pandoc.Plain(concat(name, ": ", inlines(e.description))) }
+    items[#items + 1] = inlines(e.text)
   end
-  return pandoc.Blocks({ pandoc.BulletList(items) })
+  return pandoc.Blocks({ bullets(items) })
 end
 
-function render.talks(data, kwargs)
+function render.positions(data, _, short)
+  local items = {}
+  for _, e in ipairs(list_of(data)) do
+    if not short or truthy(e.short) then
+      items[#items + 1] = inlines(e.text)
+    end
+  end
+  return pandoc.Blocks({ bullets(items) })
+end
+
+function render.software(data, _, short)
+  local full, names = {}, {}
+  for _, e in ipairs(list_of(data)) do
+    if e.cv and not truthy(e["cv-skip"]) then
+      if not short or truthy(e.short) then
+        full[#full + 1] = inlines(e.cv)
+      else
+        names[#names + 1] = linked({ pandoc.Strong(inlines(e.title)) }, e.path)
+      end
+    end
+  end
+  if #names > 0 then
+    local line = pandoc.Inlines({})
+    for i, n in ipairs(names) do
+      if i > 1 then
+        line:extend(pandoc.Inlines(", "))
+      end
+      line:extend(n)
+    end
+    full[#full + 1] = line
+  end
+  return pandoc.Blocks({ bullets(full) })
+end
+
+function render.talks(data, kwargs, short)
   local wanted = nil
   local types = str(kwargs.types)
   if types then
@@ -202,115 +229,120 @@ function render.talks(data, kwargs)
   table.sort(talks, function(a, b)
     return str(a.date) > str(b.date)
   end)
-  local out = pandoc.Blocks({})
+  local out, items = pandoc.Blocks({}), {}
   for _, e in ipairs(talks) do
     if not wanted or wanted[str(e.type)] then
-      local head = concat({ pandoc.Strong(inlines(e.title)) }, " · ", linked(inlines(e.event), e.path))
-      out:insert(entry(head, nil, month_year(e.date)))
+      if short then
+        local head = concat({ pandoc.Strong(inlines(e.title)) }, " · ", linked(inlines(e.event), e.path))
+        out:insert(entry(head, nil, month_year(e.date)))
+      else
+        items[#items + 1] = inlines(e.cv)
+      end
     end
+  end
+  if not short then
+    out:insert(bullets(items))
   end
   return out
 end
 
-function render.publications(data, kwargs)
-  local kind = str(kwargs.kind)
-  -- Number publications continuously across the groups, in PUBLICATION_ORDER.
-  local counts = {}
-  for _, p in ipairs(list_of(data)) do
-    local k = str(p.kind)
-    counts[k] = (counts[k] or 0) + 1
-  end
-  local start = 1
-  for _, k in ipairs(PUBLICATION_ORDER) do
-    if k == kind then
-      break
-    end
-    start = start + (counts[k] or 0)
-  end
+-- A citation in the style of the original CV:
+--   “Title”, Venue, vol. V, no. N, p. P, Authors (Year). Note.
+function render.publications(data)
   local items = {}
   for _, p in ipairs(list_of(data)) do
-    if not kind or str(p.kind) == kind then
-      local year = (str(p.date) or ""):sub(1, 4)
-      local title = concat("“", linked(inlines(p.title), p.path), "”")
-      local venue = concat({ pandoc.Emph(inlines(p["container-title"])) })
+    local kind = str(p.kind)
+    local year = (str(p.date) or ""):sub(1, 4)
+    local title = concat("“", linked({ pandoc.Strong({ pandoc.Emph(inlines(p.title)) }) }, p.path), "”")
+    local authors = inlines(p["authors-cv"] or p.authors)
+    local line
+    if kind == "preprint" then
+      line = concat(title, ", ", { pandoc.Emph({ pandoc.Str("arXiv:" .. (str(p.eprint) or "")) }) },
+        ". Preprint, ", { pandoc.Emph({ pandoc.Str("arXiv") }) }, ", ", authors, " (" .. year .. ").")
+    elseif kind == "proceedings" then
+      line = concat(title, ", ", authors, ", in the ", { pandoc.Emph(inlines(p["container-title"])) },
+        " (" .. year .. ").")
+    else
+      line = concat(title, ", ", { pandoc.Emph(inlines(p["container-title"])) })
       if p.volume then
-        venue = concat(venue, " ", inlines(p.volume))
+        line = concat(line, ", vol. " .. str(p.volume))
       end
-      local line = concat(inlines(p["authors-cv"] or p.authors), " (", year, "). ", title, ". ", venue, ".")
-      items[#items + 1] = { pandoc.Plain(line) }
+      if p.issue then
+        line = concat(line, ", no. " .. str(p.issue))
+      end
+      if p.page then
+        line = concat(line, ", p. " .. str(p.page))
+      end
+      line = concat(line, ", ", authors, " (" .. year .. ").")
     end
+    if p.note then
+      line = concat(line, " ", inlines(p.note), ".")
+    end
+    items[#items + 1] = { pandoc.Plain(line) }
   end
-  if #items == 0 then
-    return pandoc.Blocks({})
-  end
-  return pandoc.Blocks({ pandoc.OrderedList(items, pandoc.ListAttributes(start, "Decimal", "Period")) })
+  return pandoc.Blocks({ pandoc.OrderedList(items, pandoc.ListAttributes(1, "Decimal", "Period")) })
 end
 
-function render.proposals(data, kwargs)
+function render.proposals(data, kwargs, short)
   local role = str(kwargs.role) or "pi"
-  local out = pandoc.Blocks({})
   if role == "pi" then
-    local total, granted = 0, 0
+    local out, items = pandoc.Blocks({}), {}
     for _, p in ipairs(list_of(data.pi)) do
-      local hours = tonumber(str(p.hours) or "")
-      total = total + 1
-      if hours then
-        granted = granted + hours
+      local quoted = concat("“", inlines(p.title), "”")
+      if short then
+        local hours = str(p.hours)
+        out:insert(entry(concat({ pandoc.Strong(inlines(p.id)) }, " ", quoted), nil, hours and (hours .. " h") or nil))
+      else
+        local line = concat({ pandoc.Strong(concat(inlines(p.id), ":")) }, " ", quoted)
+        if p.granted then
+          line = concat(line, ". ", { pandoc.Strong(inlines(p.granted)) })
+        end
+        items[#items + 1] = line
       end
-      local head = concat({ pandoc.Strong(inlines(p.id)) }, " ", inlines(p.title))
-      out:insert(entry(head, nil, hours and (string.format("%d h", hours)) or nil))
     end
-    out:insert(1, pandoc.Para({
-      pandoc.Str(string.format("%d proposals as PI, with %d hours of GMRT time granted.", total, granted)),
-    }))
+    if not short then
+      out:insert(bullets(items))
+    end
     return out
   end
-  -- Co-I: collapse proposals with the same title and PI into one line.
-  local groups, order = {}, {}
-  for _, p in ipairs(list_of(data.coi)) do
-    local key = str(p.title) .. "|" .. str(p.pi)
-    if not groups[key] then
-      groups[key] = { title = p.title, pi = p.pi, ids = {} }
-      order[#order + 1] = key
-    end
-    table.insert(groups[key].ids, str(p.id))
-  end
   local items = {}
-  for _, key in ipairs(order) do
-    local g = groups[key]
-    local ids = table.concat(g.ids, ", ")
-    items[#items + 1] = {
-      pandoc.Plain(concat({ pandoc.Strong({ pandoc.Str(ids) }) }, " ", inlines(g.title), " (PI: ", inlines(g.pi), ")")),
-    }
+  for _, p in ipairs(list_of(data.coi)) do
+    items[#items + 1] = concat({ pandoc.Strong(concat(inlines(p.id), ":")) }, " “", inlines(p.title), "” (",
+      { pandoc.Strong({ pandoc.Str("PI") }) }, ": ", inlines(p.pi), ").")
   end
-  return pandoc.Blocks({ pandoc.BulletList(items) })
+  return pandoc.Blocks({ bullets(items) })
 end
 
 function render.students(data)
-  local out = pandoc.Blocks({})
-  for _, period in ipairs(list_of(data)) do
-    local parts = pandoc.Inlines({})
-    for i, s in ipairs(list_of(period.students)) do
-      if i > 1 then
-        parts:insert(pandoc.Str("; "))
-      end
-      parts:extend(concat({ pandoc.Strong(inlines(s.name)) }, " (", inlines(s.institution), ", ", inlines(s.role), ")"))
+  local periods = {}
+  for _, period in ipairs(list_of(data.periods)) do
+    local names = {}
+    for _, s in ipairs(list_of(period.students)) do
+      names[#names + 1] = inlines(s)
     end
-    out:insert(entry(parts, nil, str(period.period)))
+    periods[#periods + 1] = {
+      pandoc.Plain(concat("From ", { pandoc.Strong(inlines(period.period)) }, ":")),
+      bullets(names),
+    }
   end
-  return out
+  return pandoc.Blocks({ pandoc.Para(inlines(data.intro)), pandoc.BulletList(periods) })
 end
 
 return {
-  cv = function(args, kwargs)
+  cv = function(args, kwargs, meta)
     local name = args[1] and str(args[1])
     if not name or not render[name] then
       error("cv shortcode: unknown section '" .. tostring(name) .. "'")
     end
+    local short = str(meta["cv-form"]) == "short"
     local kw = {}
     for k, v in pairs(kwargs) do
       kw[k] = v
     end
-    return section(render[name](read_data(name), kw))
+    local out = render[name](read_data(name), kw, short)
+    if is_typst() then
+      return out
+    end
+    return pandoc.Blocks({ pandoc.Div(out, pandoc.Attr("", { "cv-section" })) })
   end,
 }

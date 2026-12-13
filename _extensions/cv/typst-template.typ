@@ -40,7 +40,7 @@
       )
     },
   )
-  set text(font: font, size: fontsize, lang: "en", region: "GB")
+  set text(font: font, size: fontsize, lang: "en", region: "GB", hyphenate: false)
   set par(justify: true, leading: 0.55em, spacing: 0.55em)
   set list(indent: 0.4em, body-indent: 0.6em, spacing: 0.6em, marker: text(fill: cv-accent, [•]))
   set enum(indent: 0.2em, body-indent: 0.6em, spacing: 0.6em)
@@ -56,15 +56,16 @@
   show heading.where(level: 2): it => block(above: 1em, below: 0.6em, sticky: true,
     text(font: heading-font, style: "italic", weight: "semibold", size: 1em, it.body))
 
-  // Header.
+  // Header: name and contact lines.
   block(below: 1.3em)[
     #text(font: heading-font, size: 2.3em, weight: "semibold", name)
     #if tagline != none {
       v(-0.2em)
       text(size: 1.1em, fill: cv-muted, tagline)
     }
-    #v(0.15em)
-    #text(size: 0.9em, contacts.map(c => box(c)).join(text(fill: cv-muted)[#h(0.5em)·#h(0.5em)]))
+    #v(0.1em)
+    #set text(size: 0.9em)
+    #stack(spacing: 0.45em, ..contacts)
   ]
 
   doc
