@@ -1,0 +1,19 @@
+---
+title: Talks & events
+title-block-banner: true
+date-format: "MMM YYYY"
+listing:
+  contents:
+    - talks.yml
+  type: table
+  page-size: 50
+  sort: "date desc"
+  filter-ui: [title, event, type]
+  sort-ui: [date, type, event]
+  fields: [date, type, event, title]
+  field-display-names:
+    date: Date
+    type: Type
+    event: Event
+    title: What
+---

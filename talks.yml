@@ -1,0 +1,83 @@
+- date: 2025-12-09
+  title: "Organiser: pulsar and FRB search tutorial"
+  type: Organised
+  event: Radio Astronomy Winter School (RAWS) 2025
+  path: https://raws.iucaa.in/RAWS2025/welcome.jsp
+- date: 2025-10-13
+  title: Talk
+  type: Talk
+  event: Fast Transient Sky (FTSky) Conference, Workshop Week
+  path: https://www.icts.res.in/program/FTSky
+- date: 2025-10-06
+  title: "Organiser: Day 1 (single-pulse search methods) of the Training School Week"
+  type: Organised
+  event: Fast Transient Sky (FTSky) Conference
+  path: https://www.icts.res.in/program/FTSky
+- date: 2025-08-17
+  title: Talk (presented by Kshitij Bane on my behalf)
+  type: Talk
+  event: URSI AP-RASC 2025, Sydney
+  path: https://ap-rasc.com/home.php
+- date: 2025-08-07
+  title: Colloquium
+  type: Talk
+  event: ICRAR, Curtin University, Perth
+  path: https://www.icrar.org
+- date: 2025-08-05
+  title: Talk
+  type: Talk
+  event: Australasian Pulsar Meeting, Swinburne University of Technology
+  path: https://www.swinburne.edu.au
+- date: 2025-07-28
+  title: Talk
+  type: Talk
+  event: Dynamic Radio Sky 2025, University of Sydney
+  path: https://drs2025.github.io/
+- date: 2025-04-21
+  title: Talk
+  type: Talk
+  event: Building Indo-UK Collaborations towards the SKA, University of Oxford
+  path: https://gtr.ukri.org/projects?ref=ST%2FY004159%2F1
+- date: 2024-11-04
+  title: Flash talk
+  type: Talk
+  event: FRB 2024, Khao Lak, Thailand
+  path: https://indico.narit.or.th/event/204/
+- date: 2024-10-22
+  title: A multi-beam FRB detection pipeline with real-time injection for the SPOTLIGHT
+  type: Talk
+  event: URSI RCRS 2024, Bhimtal
+  path: https://doi.org/10.46620/URSI_RSRC24/1002GUG4053
+- date: 2024-06-24
+  title: Talk
+  type: Talk
+  event: Localization of Fast Radio Bursts in Taiwan 2024, National Ilan University
+  path: https://events.asiaa.sinica.edu.tw/workshop/20240624/talk2view.php?i=c010bb6d7caeb8489ac9de69f01abef0
+- date: 2024-01-31
+  title: Poster
+  type: Poster
+  event: 42nd Meeting of the Astronomical Society of India, IISc Bangalore
+  path: https://www.astron-soc.in/asi2024/abstract_details/ASI2024_418
+- date: 2023-11-07
+  title: Poster and lightning talk
+  type: Poster
+  event: FRB 2023 (virtual)
+  path: https://youtu.be/NgtJUHEfp6o
+- date: 2023-10-17
+  title: Participant
+  type: Hackathon
+  event: NSM Open Hackathon 2023, IISc Bangalore
+  path: https://www.openhackathons.org/s/siteevent/a0C5e000005VZLdEAO/se000159
+- date: 2022-09-12
+  title: Participant
+  type: Hackathon
+  event: NSM Open Hackathon 2022, IIT Bombay
+  path: https://www.openhackathons.org/s/siteevent/a0C5e000005UTR3EAO/se000142
+- date: 2019-08-19
+  title: Participant
+  type: School
+  event: Radio Astronomy School (RAS) 2019, NCRA-TIFR
+- date: 2019-06-10
+  title: Attendee
+  type: Meeting
+  event: IPTA Meeting 2019, NCRA-TIFR
