@@ -1,44 +1,88 @@
+# Packages and pipelines.
+#   title, description, categories, path: used by the Software page.
+#   cv: the entry as it appears in the CV (verbatim from the original CV);
+#   cv-skip: covered by another entry's cv text; short: true gives the full entry in the short CV
+#   (other entries are listed by name only).
 - title: aamulti / aa.single
   description: The SPOTLIGHT multibeam real-time transient detection system's search stage, processing 640 beams on 32 NVIDIA A100 GPUs (plus a single-beam variant).
-  categories: [SPOTLIGHT, FRBs, GPU]
+  categories:
+  - SPOTLIGHT
+  - FRBs
+  - GPU
   path: https://github.com/nsmspotlight/aamulti
+  cv: '[**aamulti**](https://github.com/nsmspotlight/aamulti)/[**aa.single**](https://github.com/nsmspotlight/aa.single) and [**spltpipe**](https://github.com/nsmspotlight/spltpipe)/[**splt.single**](https://github.com/nsmspotlight/splt.single): The **SPOTLIGHT multibeam, real-time transient detection system**, built as two independently running asynchronous stages, in order to process 640 beams while effectively utilising 32 NVIDIA A100 GPUs, 768 CPU cores, and 12 TB of memory. In parallel, a similar pipeline processes a single incoherent array (IA) beam. Details in [**Panda et al. (2026)**](https://arxiv.org/abs/2606.27262).'
+  short: true
 - title: spltpipe / splt.single
   description: The second, asynchronous stage of SPOTLIGHT's real-time transient detection system (plus a single-beam variant).
-  categories: [SPOTLIGHT, FRBs]
+  categories:
+  - SPOTLIGHT
+  - FRBs
   path: https://github.com/nsmspotlight/spltpipe
+  cv-skip: true
 - title: ffapipe
   description: An FFA-based slow-pulsar search pipeline for the GHRSS survey. Running since 2019; six pulsar discoveries.
-  categories: [GHRSS, Pulsars]
+  categories:
+  - GHRSS
+  - Pulsars
   path: https://github.com/GHRSS/ffapipe
+  cv: '[**ffapipe**](https://github.com/GHRSS/ffapipe): An FFA-based slow pulsar search pipeline built for the **GMRT High Resolution Southern Sky** (**GHRSS**) **survey**. This has led to the discovery of **6 pulsars**, published in [**Singh et al. 2022**](https://arxiv.org/abs/2206.00427) and [**Singh et al. 2023**](https://arxiv.org/abs/2210.16650). It has been deployed for processing data from the GHRSS survey since 2019.'
+  short: true
 - title: ver0
   description: A fully automated offline FRB search pipeline that processed all SPOTLIGHT data in GTAC cycles 47 and 48.
-  categories: [SPOTLIGHT, FRBs]
+  categories:
+  - SPOTLIGHT
+  - FRBs
   path: https://github.com/nsmspotlight/ver0
+  cv: '[**ver0**](https://github.com/nsmspotlight/ver0): A completely-automated, offline FRB search pipeline built for the **SPOTLIGHT project**. This was used to process all data obtained from the SPOTLIGHT backend in GTAC Cycles 47 and 48, and was retired after a real-time transient search pipeline was deployed in GTAC Cycle 49.'
 - title: xtract2fil
   description: Extracts SIGPROC filterbank files from SPOTLIGHT's raw data.
-  categories: [SPOTLIGHT, Python]
+  categories:
+  - SPOTLIGHT
+  - Python
   path: https://github.com/nsmspotlight/xtract2fil
+  cv: '[**xtract2fil**](https://github.com/nsmspotlight/xtract2fil): A Python package developed for extracting SIGPROC filterbank files from raw files obtained from the SPOTLIGHT backend.'
 - title: shazam
   description: A Python package and C/C++ library for attaching to SPOTLIGHT's ring buffers. Used in the real-time pipeline.
-  categories: [SPOTLIGHT, Python, C/C++]
+  categories:
+  - SPOTLIGHT
+  - Python
+  - C/C++
   path: https://github.com/astrogewgaw/shazam
+  cv: '[**shazam**](https://github.com/astrogewgaw/shazam): A Python package and C/C++ library for attaching to SPOTLIGHT’s ring buffers. Currently deployed in SPOTLIGHT’s real-time transient search pipeline.'
 - title: scarab
   description: FRB burst analysis. Used to measure the 167 bursts in Panda et al. (2025).
-  categories: [FRBs, Python]
+  categories:
+  - FRBs
+  - Python
   path: https://github.com/astrogewgaw/scarab
+  cv: '[**scarab**](https://github.com/astrogewgaw/scarab): A Python package for analysing FRB data. This was used to obtain the burst parameters for 167 bursts in [**Panda et al. 2025**](https://iopscience.iop.org/article/10.3847/1538-4357/adeb74). It will eventually be deployed for the analysis of transients obtained from the **SPOTLIGHT project**.'
 - title: candies
   description: Fast feature generation for FRB candidate classification. Used in SPOTLIGHT's real-time pipeline.
-  categories: [FRBs, Python, ML]
+  categories:
+  - FRBs
+  - Python
+  - ML
   path: https://github.com/astrogewgaw/candies
+  cv: '[**candies**](https://github.com/astrogewgaw/candies): A Python package for generating features for FRB classification optimally and quickly. Deployed in SPOTLIGHT’s real-time transient detection pipeline.'
 - title: gmrtetc
   description: The GMRT Exposure Time Calculator, as a Python package.
-  categories: [GMRT, Python]
+  categories:
+  - GMRT
+  - Python
   path: https://github.com/astrogewgaw/gmrtetc
+  cv: '[**gmrtetc**](https://github.com/astrogewgaw/gmrtetc): A Python package implementing GMRT’s Exposure Time Calculator. This was used to obtain flux and fluence estimates for all bursts published in [**Panda et al. 2025**](https://iopscience.iop.org/article/10.3847/1538-4357/adeb74).'
 - title: priwo
   description: Read and write pulsar and FRB data in many formats.
-  categories: [Pulsars, FRBs, Python]
+  categories:
+  - Pulsars
+  - FRBs
+  - Python
   path: https://github.com/astrogewgaw/priwo
+  cv: '[**priwo**](https://github.com/astrogewgaw/priwo): A Python package for reading and writing pulsar and FRB data from multiple formats.'
 - title: epndb
   description: Python access to the EPN Database of Pulsar Profiles.
-  categories: [Pulsars, Python]
+  categories:
+  - Pulsars
+  - Python
   path: https://github.com/astrogewgaw/epndb
+  cv: '[**epndb**](https://github.com/astrogewgaw/epndb): A Python package that allows access to the [**EPN''s Database of Pulsar Profiles**](http://www.epta.eu.org/epndb).'

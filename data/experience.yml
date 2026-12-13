@@ -1,40 +1,70 @@
-- title: "Doctoral thesis: An Efficient Probe for the High Time Resolution Universe with the GMRT"
-  org: NCRA-TIFR, Pune
-  date: Aug 2023 – present
-  url: https://spotlight.ncra.tifr.res.in
+# Verbatim from the original CV.
+#   short: true keeps the description in the short CV (otherwise only title, place and dates).
+- title: "Doctoral Thesis Project: An Efficient Probe for the High Time Resolution Universe with the GMRT"
+  org: NCRA - TIFR
+  date: "Aug 2023 – Mar 2027 (expected)"
+  short: true
   details: >-
-    Centred on [SPOTLIGHT](https://spotlight.ncra.tifr.res.in), the GMRT's flagship 24/7 commensal survey
-    for fast radio bursts (FRBs) and pulsars, which is expected to detect and localise more than 300 FRBs
-    over 3 years across 300–1460 MHz. My thesis covers (1) building and testing the multi-beam, real-time
-    transient detection pipeline, (2) optimising feature extraction and ML/DL-based candidate
-    classification, and (3) studying hyperactive repeating FRBs, both known ones and those SPOTLIGHT
-    discovers. Expected completion: March 2027.
-- title: "Master's thesis: Hydrogen-bonding interactions of astrochemically relevant molecules"
+    My ongoing PhD thesis is centred around the [**S**urvey for s**P**oradic radi**O** burs**T**s via a
+    commensa**L** mult**I**beam **G**PU-powered **H**PC at the GMR**T** (**SPOTLIGHT**) project](https://spotlight.ncra.tifr.res.in).
+    SPOTLIGHT, as one of the flagship projects of the GMRT, enables a unique 24/7 commensal survey for fast
+    radio bursts (FRBs) and pulsars. The extremely bright millisecond-duration events from FRBs are examples
+    of one of the most extreme coherent radio emissions in the Universe, providing a unique opportunity to
+    probe the ionization, densities, and magnetic properties of plasma on a cosmological scale. The SPOTLIGHT
+    aims to use the unprecedented sensitivity and wider low-frequency coverage (300 to 1460 MHz) of the GMRT,
+    enabling transformational and high-impact science in time-domain astronomy. From 3 years of science
+    operation, the **SPOTLIGHT** project is expected to detect and localise more than 300 FRBs. My thesis
+    focuses on a few key aspects of the project, such as 1) building and testing the multi-beam real-time
+    transient detection pipeline, 2) optimising feature extraction and ML/DL-based candidate classification,
+    and 3) studying both current hyperactive FRBs, as well as FRBs that will be discovered in the future
+    through the SPOTLIGHT project.
+- title: "Master’s Thesis Project: A Study of Hydrogen-Bonding Interactions of Astrochemically Relevant Molecules"
   org: BITS Pilani
-  date: Jan – Apr 2020
+  date: Jan 2020 to Apr 2020
   details: >-
-    Studied water and hydrogen-sulphide complexes of the interstellar amino-acid precursors
-    aminoacetonitrile (NH~2~CH~2~CN) and hydroxyacetonitrile (HOCH~2~CN), proton-relay isomerisation
-    mechanisms, and alternative routes to amino acids in interstellar environments.
-- title: "Bachelor's thesis: An FFA-based pulsar search pipeline for the GHRSS survey"
-  org: NCRA-TIFR, Pune
-  date: Aug – Dec 2019
+    I aimed to study the interactions of water complexes of astrochemically significant molecules, such as
+    aminoacetonitrile (NH~2~CH~2~CN) and hydroxyacetonitrile (HOCH~2~CN) (both amino acid precursors and
+    known to be present in the ISM). I compared the interactions of these water complexes, with similar
+    complexes formed with hydrogen sulphide, H~2~S. Studied possible proton-relay mechanisms that could lead
+    to isomerisation reactions of these molecules, while interacting with water and hydrogen sulphide
+    clusters. Came up with and studied the feasibility of alternate mechanisms for the formation of
+    amino-acids from these molecules, particularly in interstellar environments.
+- title: "Bachelor’s Thesis Project: Building an FFA-based Pulsar Search Pipeline for the GHRSS Survey"
+  org: NCRA - TIFR
+  date: Aug 2019 to Dec 2019
   details: >-
-    Built [`ffapipe`](https://github.com/GHRSS/ffapipe), an automated Fast Folding Algorithm pipeline that
-    searches [GHRSS](http://www.ncra.tifr.res.in/~bhaswati/GHRSS.html) survey data for long-period
-    pulsars. It has processed thousands of GB of data and led to the discovery of 6 pulsars
-    ([Singh et al. 2022](https://arxiv.org/abs/2206.00427); [Singh et al. 2023](https://arxiv.org/abs/2210.16650)).
-- title: "Visiting Students' Research Programme: FFT vs FFA pulsar searches"
-  org: NCRA-TIFR, Pune
-  date: May – Jul 2019
+    My Bachelor’s thesis project involved building [**ffapipe**](https://github.com/GHRSS/ffapipe), which is
+    an automated data processing pipeline for searching for long period pulsars using the Fast Folding
+    Algorithm (FFA) in data from the [**G**MRT **H**igh **R**esolution **S**outhern **S**ky (**GHRSS**)
+    survey](http://www.ncra.tifr.res.in/~bhaswati/GHRSS.html). It helped in the analysis of thousands of GBs
+    of data from the survey, and directly led to the discovery of 6 pulsars, which have been reported in two
+    separate papers, both of which I am a co-author in: “[***The GMRT High Resolution Southern Sky Survey
+    for Pulsars and Transients. III. Searching for Long-period Pulsars***](https://arxiv.org/abs/2206.00427)”
+    and “[***The GMRT High Resolution Southern Sky Survey for Pulsars and Transients. IV: Discovery of 4 new
+    pulsars with an FFA search***](https://arxiv.org/abs/2210.16650)”. The GHRSS survey is the most
+    successful pulsar survey ever conducted with the GMRT, and has led to the discovery of 31 sources out of
+    which 26 are normal radio pulsars, 2 are millisecond pulsars (MSPs), 2 are mildly recycled pulsars, and
+    3 are rotational radio transients (RRATs).
+- title: "Summer Internship: Visiting Students’ Research Programme (VSRP)"
+  org: NCRA - TIFR
+  date: May 2019 to July 2019
   details: >-
-    Compared [PRESTO](https://github.com/scottransom/presto) (FFT periodicity search) with
-    [riptide](https://github.com/v-morello/riptide/) (FFA) on simulated data, showing that the FFA is
-    more sensitive to long-period (*P* > 100 ms) pulsars.
-- title: "Design project: NASA Radio Jove telescope"
+    My project involved comparing two pulsar search algorithms: the FFT-based periodicity search, and the
+    Fast Folding Algorithm (FFA). While the former strategy has been the one primarily used by the majority
+    of pulsar surveys, it has since been seen that it is biassed against the detection of long period
+    pulsars (that is, pulsars with a period, P > 100 ms). Thus, one turns to the latter algorithm, which
+    instead searches for periodic signals in the time domain, via “folding” the time series in order to
+    amplify the signal-to-noise ratio (SNR). My aim was to compare
+    [**PRESTO**](https://github.com/scottransom/presto), which implements the FFT-based periodicity search,
+    to [**riptide**](https://github.com/v-morello/riptide/), which implements the FFA. Using simulated data,
+    we were able to conclude that the FFA’s performance was superior for long period pulsars.
+- title: "Design Project: NASA Radio Jove Telescope"
   org: BITS Pilani
-  date: Aug 2016 – Mar 2019
+  date: Aug 2016 to Mar 2019
   details: >-
-    Led the team that built BITS Pilani's first working radio telescope as part of NASA's Radio Jove
-    project: a dual-dipole array with a 100 kHz band at 20.1 MHz, for decametric emission from Jupiter
-    and the Sun. It is still used to teach students the basics of radio astronomy.
+    Headed a team that constructed the first functional radio telescope in BITS Pilani as part of the NASA
+    Radio Jove Project, and joined a network of researchers and students from 70 different countries working
+    on detecting and analysing Jovian and solar radio emissions. The telescope is a dual dipole array with a
+    narrow bandwidth of 100 kHz centred on 20.1 MHz, which is optimum for detecting decametric emissions from
+    Jupiter. It is designed to be easy to set up, use, and understand. Thus, the telescope has since helped
+    many students at BITS Pilani learn the basics of radio astronomy.

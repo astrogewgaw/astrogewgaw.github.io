@@ -1,18 +1,20 @@
-# Students I helped mentor during their projects at NCRA-TIFR with Prof. Jayanta Roy.
-- period: 2025 – 2026
-  students:
-    - {name: Vyaas Ramakrishnan, institution: IIT Hyderabad, role: Visiting Students' Research Programme}
-    - {name: Raghav Wani, institution: IISER Pune, role: Final-year thesis}
-    - {name: Nishant Pradeep Deo, institution: IISER Kolkata, role: Final-year thesis}
-    - {name: Param Joshi, institution: NIT Rourkela, role: Final-year thesis}
-    - {name: Siddhant Mutha, institution: Fergusson College, role: Intern}
-    - {name: Aamod Sardeshpande, institution: Sardar Patel Institute of Technology, role: Intern}
-- period: 2024 – 2025
-  students:
-    - {name: Hardik Medhi, institution: Fergusson College, role: Visiting Students' Research Programme}
-    - {name: Samyak Gothi, institution: IIT Delhi, role: Intern}
-    - {name: Bhavnesh Bhat, institution: IIT Roorkee, role: Intern}
-    - {name: Kenil Ajudiya, institution: IISc Bangalore, role: Intern and final-year thesis}
-    - {name: Raghav Wani, institution: IISER Pune, role: Intern}
-    - {name: Ritavash Debnath, institution: IISER Pune, role: Final-year thesis}
-    - {name: Tejas Kamble, institution: IIT Kharagpur, role: Intern}
+# Verbatim from the original CV ("Professional Development"). Typo fix: "Ferguson" -> "Fergusson".
+intro: "Helped the following students during their internship at NCRA-TIFR with Prof. Jayanta Roy:"
+periods:
+  - period: 2024 - 2025
+    students:
+      - "Hardik Medhi | *Fergusson College* (**Visiting Students’ Research Programme**)"
+      - "Samyak Gothi | *IIT Delhi* (**Intern**)"
+      - "Bhavnesh Bhat | *IIT Roorkee* (**Intern**)"
+      - "Kenil Ajudiya | *IISc Bangalore* (**Intern** + **Final Year Thesis Project**)"
+      - "Raghav Wani | *IISER Pune* (**Intern**)"
+      - "Ritavash Debnath | *IISER Pune* (**Final Year Thesis Project**)"
+      - "Tejas Kamble | *IIT Kharagpur* (**Intern**)"
+  - period: 2025 - 2026
+    students:
+      - "Vyaas Ramakrishnan | *IIT Hyderabad* (**Visiting Students’ Research Programme**)"
+      - "Raghav Wani | *IISER Pune* (**Final Year Thesis Project**)"
+      - "Nishant Pradeep Deo | *IISER Kolkata* (**Final Year Thesis Project**)"
+      - "Param Joshi | *NIT Rourkela* (**Final Year Thesis Project**)"
+      - "Siddhant Mutha | *Fergusson College* (**Intern**)"
+      - "Aamod Sardeshpande | *Sardar Patel Institute of Technology* (**Intern**)"

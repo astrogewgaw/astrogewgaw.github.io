@@ -1,13 +1,14 @@
-- title: Member of the development and science teams, SPOTLIGHT collaboration
-  date: Aug 2023 – present
-- title: Member, GHRSS survey collaboration
-  date: Aug 2020 – present
-- title: Creator and administrator of the [SPOTLIGHT](https://github.com/nsmspotlight) and [GHRSS](https://github.com/GHRSS) GitHub organisations
-- title: Creator and administrator of the SPOTLIGHT Slack workspace (26 members)
-- title: Member, NCRA Social Media Outreach Team (Facebook, Twitter/X, Instagram)
-- title: Member, Sky Watch Array Network (SWAN), a collaboration of RRI and IIA, Bangalore
-  date: Aug 2016 – present
-- title: Founding member, Radio Astronomy Club, BITS Pilani
-  date: Aug 2016 – Jul 2020
-- title: Secretary (2017–18) and member, Astronomy Club, BITS Pilani
-  date: Aug 2015 – Jul 2020
+# Verbatim from the original CV ("Positions of Responsibility").
+#   short: true includes the entry in the short CV.
+# Typo fix: "Survey of sPoradic" -> "Survey for sPoradic" (the project's name, as elsewhere in the CV).
+- short: true
+  text: "**Part of both the development and science teams** of the **S**urvey for s**P**oradic radi**O** Burs**T**s via a commensa**L**, mult**I**beam, **G**PU-powered **H**PC at the GMR**T** (**SPOTLIGHT**) collaboration (**Aug 2023 - Present**)."
+- short: true
+  text: "**Member** of the **G**MRT **H**igh **R**esolution **S**outhern **S**ky (**GHRSS**) survey collaboration (**Aug 2020 - Present**)."
+- short: true
+  text: "Created, and currently manage, the GitHub organisations for both the **SPOTLIGHT project** ([**https://github.com/nsmspotlight**](https://github.com/nsmspotlight)) and the **GHRSS survey** ([**https://github.com/GHRSS**](https://github.com/GHRSS))."
+- text: "Created the Slack workspace for the **SPOTLIGHT project** ([**nsms-spotlight.slack.com**](http://nsms-spotlight.slack.com)), and currently manage it. Consists of 26 members."
+- text: "**Member** of **NCRA’s** **Social Media Outreach Team**, which manages the institute’s outreach across multiple social media networks, including Facebook, Twitter/X, and Instagram."
+- text: "**Member** of the **Sky Watch Array Network (SWAN)**, a collaborative effort by RRI, Bangalore and IIA, Bangalore (**Aug 2016 – Present**)"
+- text: "**Founding Member** of *The Radio Astronomy Club*, BITS Pilani (**Aug 2016 – Jul 2020**)"
+- text: "**Secretary** of the *Astronomy Club*, BITS Pilani (Aug 2017 - May 2018) and **Member** of the *Astronomy Club* (**Aug 2015 - Jul 2020**)."

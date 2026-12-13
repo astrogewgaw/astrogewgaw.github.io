@@ -1,41 +1,43 @@
-# GMRT observing proposals. `hours` is the time granted; omit it if not granted or unknown.
+# Verbatim from the original CV ("Observing proposals submitted").
+#   hours: hours granted (used for the short CV); granted: the original wording (full CV).
+# Typo fixes: "FRB20240114A" -> "FRB 20240114A"; "transients : A SKA" -> "transients: A SKA".
 pi:
-  - {id: DDT C474, title: "Low frequency wideband follow-up of a recently discovered hyperactive repeater, FRB 20251229A", hours: 8}
-  - {id: "50_007", title: "Monitoring the evolution of the spectro-temporal and polarimetric properties of the hyperactive FRB 20240114A", hours: 24}
-  - {id: "50_006", title: "Prompt wideband follow-up of SPOTLIGHT-detected transients", hours: 4}
-  - {id: "49_141", title: "Prompt wideband follow-up of SPOTLIGHT-detected FRBs", hours: 4}
-  - {id: DDT C428, title: "Low-frequency, wideband follow-up of an extremely bright fast radio burst, FRB 20250316A", hours: 6}
-  - {id: "48_089", title: "Investigating the spectro-temporal evolution of FRB 20240114A", hours: 18}
-  - {id: "48_060", title: "Prompt follow-up of hyperactive FRBs with the GMRT using the SPOTLIGHT backend", hours: 10}
-  - {id: "47_068", title: "Prompt follow-up of hyperactive FRBs using the uGMRT", hours: 12}
-  - {id: "47_036", title: "Coherently dedispersed wideband spectro-temporal-polarimetric study of FRB 240114A", hours: 36}
-  - {id: DDT 370, title: "Low-frequency, wideband follow-up of an active repeating fast radio burst, FRB 20240619D", hours: 4}
-  - {id: DDT 364, title: "Low-frequency follow-up of the repeating fast radio burst FRB 240209A", hours: 8}
-  - {id: DDT C357, title: "Simultaneous multi-frequency follow-up of the hyperactive repeater FRB 20240114A with the GMRT, Stockert and XMM-Newton telescopes"}
-  - {id: DDT C353, title: "Probing the polarisation properties of the active, repeating fast radio burst, FRB 20240114A", hours: 8}
-  - {id: DDT C340, title: "Probing the emission spectrum of an active repeating fast radio burst FRB 20240114A", hours: 4}
-  - {id: DDT C337, title: "Wideband follow-up of an active repeating fast radio burst FRB 20240216A", hours: 4}
-  - {id: DDT C333, title: "Probing the persistent radio source and microstructure of FRB 20240114A", hours: 8}
+  - {id: DDT C474, title: "Low frequency wideband follow-up of a recently discovered hyperactive repeater, FRB 20251229A", hours: 8, granted: "Granted 8 hours of observation time."}
+  - {id: "50_007", title: "Monitoring the evolution of the spectro-temporal and polarimetric properties of the hyperactive FRB 20240114A", hours: 24, granted: "Granted 24 hours of observation time."}
+  - {id: "50_006", title: "Prompt wideband follow-up of SPOTLIGHT-detected transients", hours: 4, granted: "Granted 4 hours of observation time."}
+  - {id: "49_141", title: "Prompt wideband follow-up of SPOTLIGHT-detected FRBs", hours: 4, granted: "Granted 4 hours of observation time."}
+  - {id: DDT C428, title: "Low-frequency, wideband follow-up of an extremely bright fast radio burst, FRB 20250316A", hours: 6, granted: "Granted 6 hours of observation time."}
+  - {id: "48_089", title: "Investigating the spectro-temporal evolution of FRB 20240114A", hours: 18, granted: "Granted 18 hours of observation time."}
+  - {id: "48_060", title: "Prompt follow-up of hyperactive FRBs with the GMRT using the SPOTLIGHT backend", hours: 10, granted: "Granted 10 hours of observation time."}
+  - {id: "47_068", title: "Prompt follow-up of hyperactive FRBs using the uGMRT", hours: 12, granted: "Granted 12 hours of observation time."}
+  - {id: "47_036", title: "Coherently dedispersed wideband spectro-temporal-polarimetric study of FRB 240114A", hours: 36, granted: "Granted 36 hours of observation time."}
+  - {id: DDT 370, title: "Low-frequency, wideband follow-up of an active repeating fast radio burst, FRB 20240619D", hours: 4, granted: "Granted 4 hours of observation time."}
+  - {id: DDT 364, title: "Low-frequency follow-up of the repeating fast radio burst FRB 240209A", hours: 8, granted: "Granted full observation time of 8 hours proposed."}
+  - {id: DDT C357, title: "Simultaneous multi-frequency follow-up of the hyperactive repeater FRB 20240114A with the GMRT, Stockert and XMM-Newton Telescopes"}
+  - {id: DDT C353, title: "Probing the polarisation properties of the active, repeating fast radio burst, FRB 20240114A", hours: 8, granted: "Granted full observation time of 8 hours."}
+  - {id: DDT C340, title: "Probing the emission spectrum of an active repeating fast radio burst FRB 20240114A", hours: 4, granted: "Granted full observation time of 4 hours."}
+  - {id: DDT C337, title: "Wideband follow-up of an active repeating fast radio burst FRB 20240216A", hours: 4, granted: "Granted full observation time of 4 hours."}
+  - {id: DDT C333, title: "Probing the persistent radio source and microstructure of FRB 20240114A", hours: 8, granted: "Granted full observation time of 8 hours."}
   - {id: DDT C330, title: "Wideband follow-up of the repeating fast radio burst FRB 20240114A"}
 coi:
   - {id: DDT C491, title: "A persistent radio source towards FRB 20251229A", pi: Sridhar Gajendran}
-  - {id: "50_016", title: "Monitoring the evolution of spectro-temporal and polarimetric properties of 2 potential hyperactive repeaters: FRB 20251130A and FRB 20251229A", pi: Chahat Dudeja}
-  - {id: "50_100", title: "Position angle study of GPM 1839-10 across active windows", pi: Suryarao Bethapudi}
-  - {id: "50_003", title: "Follow-up of active repeating FRBs using SPOTLIGHT", pi: Chahat Dudeja}
-  - {id: "49_099", title: "Rapid follow-up of active repeaters with SPOTLIGHT", pi: Arpan Pal}
-  - {id: "48_144", title: "Investigating the source mechanism and active window evolution of FRB 20180916B", pi: Siddhartha Bhattacharyya}
-  - {id: "48_130", title: "GHRSS survey for millisecond pulsars and transients: a SKA precursor survey", pi: Bhaswati Bhattacharyya}
+  - {id: "50_016", title: "Monitoring the evolution of Spectro-Temporal and Polarimetric properties of 2 potential hyperactive repeaters: FRB 20251130A and FRB 20251229A", pi: Chahat Dudeja}
+  - {id: "50_100", title: "Position Angle study of GPM 1839-10 across active windows", pi: Suryarao Bethapudi}
+  - {id: "50_003", title: "Follow-up of Active Repeating FRBs using SPOTLIGHT", pi: Chahat Dudeja}
+  - {id: "49_099", title: "Rapid Follow-up of Active Repeaters with SPOTLIGHT", pi: Arpan Pal}
+  - {id: "48_144", title: "Investigating the Source Mechanism and Active Window Evolution of FRB 20180916B", pi: Siddhartha Bhattacharyya}
+  - {id: "48_130", title: "GMRT High Resolution Southern Sky (GHRSS) survey for millisecond pulsars and transients: A SKA precursor survey", pi: Bhaswati Bhattacharyya}
   - {id: "48_114", title: "Prompt follow-up of uGMRT SPOTLIGHT discovered new pulsars with GWB backend", pi: Jyotirmoy Das}
-  - {id: "48_071", title: "Rapid follow-up of active CHIME repeaters with SPOTLIGHT", pi: Arpan Pal}
-  - {id: "48_062", title: "Multiwavelength constraints on the nature of fast radio bursts with uGMRT and XMM-Newton", pi: Florian Eppel}
+  - {id: "48_071", title: "Rapid Follow-up of Active CHIME Repeaters with SPOTLIGHT", pi: Arpan Pal}
+  - {id: "48_062", title: "Multiwavelength Constraints on the Nature of Fast Radio Bursts with uGMRT and XMM-Newton", pi: Florian Eppel}
   - {id: DDT C380, title: "Low frequency burst detection and arcsec localisation of FRB 20240316A with uGMRT", pi: Ajay Kumar}
   - {id: "47_124", title: "Study the possible shift of active window of FRB 20180916B to probe its source mechanism", pi: Siddhartha Bhattacharyya}
-  - {id: "47_113", title: "GHRSS survey for millisecond pulsars and transients: a SKA precursor survey", pi: Bhaswati Bhattacharyya}
-  - {id: "47_110", title: "Follow-up observations of CHIME-triggered repeating FRBs with the GMRT", pi: Chahat Dudeja}
-  - {id: "44_104", title: "GHRSS survey for millisecond pulsars and transients: a SKA precursor survey", pi: Bhaswati Bhattacharyya}
-  - {id: "43_112", title: "GHRSS survey for millisecond pulsars and transients: a SKA precursor survey", pi: Bhaswati Bhattacharyya}
-  - {id: "42_079", title: "GHRSS survey for millisecond pulsars and transients: a SKA precursor survey", pi: Bhaswati Bhattacharyya}
-  - {id: "41_083", title: "GHRSS survey for millisecond pulsars and transients: a SKA precursor survey", pi: Bhaswati Bhattacharyya}
-  - {id: "40_068", title: "GHRSS survey for millisecond pulsars and transients: a SKA precursor survey", pi: Bhaswati Bhattacharyya}
-  - {id: "39_062", title: "GHRSS survey for millisecond pulsars and transients: a SKA precursor survey", pi: Bhaswati Bhattacharyya}
-  - {id: "38_038", title: "GHRSS survey for millisecond pulsars and transients: a SKA precursor survey", pi: Bhaswati Bhattacharyya}
+  - {id: "47_113", title: "GMRT High Resolution Southern Sky (GHRSS) survey for millisecond pulsars and transients: A SKA precursor survey", pi: Bhaswati Bhattacharyya}
+  - {id: "47_110", title: "Follow-up Observations of CHIME-Triggered Repeating FRBs with the GMRT", pi: Chahat Dudeja}
+  - {id: "44_104", title: "GMRT High Resolution Southern Sky (GHRSS) survey for millisecond pulsars and transients: A SKA precursor survey", pi: Bhaswati Bhattacharyya}
+  - {id: "43_112", title: "GMRT High Resolution Southern Sky (GHRSS) survey for millisecond pulsars and transients: A SKA precursor survey", pi: Bhaswati Bhattacharyya}
+  - {id: "42_079", title: "GMRT High Resolution Southern Sky (GHRSS) survey for millisecond pulsars and transients: A SKA precursor survey", pi: Bhaswati Bhattacharyya}
+  - {id: "41_083", title: "GMRT High Resolution Southern Sky (GHRSS) survey for millisecond pulsars and transients: A SKA precursor survey", pi: Bhaswati Bhattacharyya}
+  - {id: "40_068", title: "GMRT High Resolution Southern Sky (GHRSS) survey for millisecond pulsars and transients: A SKA precursor survey", pi: Bhaswati Bhattacharyya}
+  - {id: "39_062", title: "GMRT High Resolution Southern Sky (GHRSS) survey for millisecond pulsars and transients: A SKA precursor survey", pi: Bhaswati Bhattacharyya}
+  - {id: "38_038", title: "GMRT High Resolution Southern Sky (GHRSS) survey for millisecond pulsars and transients: A SKA precursor survey", pi: Bhaswati Bhattacharyya}

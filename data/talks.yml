@@ -1,83 +1,105 @@
+# Talks, posters, schools and meetings.
+#   event, title, type, date, path: used by the Talks page and the short CV.
+#   cv: the entry as it appears in the full CV (verbatim from the original CV).
+#   Types: Talk, Poster, Organised (CV: "Organising Schools and Workshops"),
+#          Hackathon, School, Meeting.
 - date: 2025-12-09
-  title: "Organiser: pulsar and FRB search tutorial"
+  title: Led the organisation of the tutorial on pulsar and FRB search
   type: Organised
   event: Radio Astronomy Winter School (RAWS) 2025
   path: https://raws.iucaa.in/RAWS2025/welcome.jsp
+  cv: Led the organisation of the tutorial on pulsar and FRB search as a part of the [**Radio Astronomy Winter School (RAWS) 2025**](https://raws.iucaa.in/RAWS2025/welcome.jsp), held from 9th to 19th December 2025.
 - date: 2025-10-13
   title: Talk
   type: Talk
   event: Fast Transient Sky (FTSky) Conference, Workshop Week
   path: https://www.icts.res.in/program/FTSky
+  cv: Gave a talk in the Workshop Week at the [**Fast Transient Sky (FTSky) Conference**](https://www.icts.res.in/program/FTSky), held from 13th to 17th October 2025.
 - date: 2025-10-06
-  title: "Organiser: Day 1 (single-pulse search methods) of the Training School Week"
+  title: Led the organisation of Day 1 of the Training School Week
   type: Organised
   event: Fast Transient Sky (FTSky) Conference
   path: https://www.icts.res.in/program/FTSky
+  cv: Led the organisation of Day 1, focused on teaching single pulse search methods for radio data, of the Training School Week at the [**Fast Transient Sky (FTSky) Conference**](https://www.icts.res.in/program/FTSky), held from 6th to 10th October 2025.
 - date: 2025-08-17
-  title: Talk (presented by Kshitij Bane on my behalf)
+  title: Talk (given by Kshitij Bane on my behalf)
   type: Talk
-  event: URSI AP-RASC 2025, Sydney
+  event: URSI AP-RASC (2025), Sydney
   path: https://ap-rasc.com/home.php
+  cv: Got selected for a talk at [**URSI AP-RASC (2025)**](https://ap-rasc.com/home.php), held at the International Convention Centre (ICC) in Sydney, Australia, from 17th to 22nd August 2025. Talk given by Kshitij Bane on my behalf.
 - date: 2025-08-07
   title: Colloquium
   type: Talk
-  event: ICRAR, Curtin University, Perth
+  event: International Centre for Radio Astronomy Research (ICRAR), Curtin University
   path: https://www.icrar.org
+  cv: Gave a colloquium at the [**International Centre for Radio Astronomy Research (ICRAR)**](https://www.icrar.org) in [**Curtin University**](https://www.curtin.edu.au) on 7th August 2025.
 - date: 2025-08-05
   title: Talk
   type: Talk
   event: Australasian Pulsar Meeting, Swinburne University of Technology
   path: https://www.swinburne.edu.au
+  cv: Gave a talk at the **Australasian Pulsar Meeting**, held both in-person at the [**Swinburne University of Technology**](https://www.swinburne.edu.au), as well as online, on 5th August 2025.
 - date: 2025-07-28
   title: Talk
   type: Talk
-  event: Dynamic Radio Sky 2025, University of Sydney
+  event: Dynamic Radio Sky Conference (2025), University of Sydney
   path: https://drs2025.github.io/
+  cv: Gave a talk at the [**Dynamic Radio Sky Conference (2025)**](https://drs2025.github.io/), held at the University of Sydney, from 28th July to 1st August 2025.
 - date: 2025-04-21
   title: Talk
   type: Talk
   event: Building Indo-UK Collaborations towards the SKA, University of Oxford
   path: https://gtr.ukri.org/projects?ref=ST%2FY004159%2F1
+  cv: Gave a talk at the "[**Building Indo-UK Collaborations towards the SKA**](https://gtr.ukri.org/projects?ref=ST%2FY004159%2F1)" meeting held at the University of Oxford from 21st to 24th April 2025.
 - date: 2024-11-04
   title: Flash talk
   type: Talk
-  event: FRB 2024, Khao Lak, Thailand
+  event: FRB 2024 Conference, Khao Lak, Thailand
   path: https://indico.narit.or.th/event/204/
+  cv: Gave a flash talk in the [**FRB 2024 Conference**](https://indico.narit.or.th/event/204/), held at JW Marriott Khao Lak Resort and Spa in Khao Lak, Phang Nga, Thailand from 4th to 8th November 2024.
 - date: 2024-10-22
-  title: A multi-beam FRB detection pipeline with real-time injection for the SPOTLIGHT
+  title: Talk
   type: Talk
   event: URSI RCRS 2024, Bhimtal
   path: https://doi.org/10.46620/URSI_RSRC24/1002GUG4053
+  cv: Gave a [**talk**](https://doi.org/10.46620/URSI_RSRC24/1002GUG4053) in [**URSI RCRS 2024**](https://www.aries.res.in/ursi.rcrs2024), held at Graphics Era Hill University, Bhimtal, from 22nd to 25th October 2024.
 - date: 2024-06-24
   title: Talk
   type: Talk
-  event: Localization of Fast Radio Bursts in Taiwan 2024, National Ilan University
+  event: Localization of fast radio bursts in Taiwan (2024), National Ilan University
   path: https://events.asiaa.sinica.edu.tw/workshop/20240624/talk2view.php?i=c010bb6d7caeb8489ac9de69f01abef0
+  cv: Gave a [**talk**](https://events.asiaa.sinica.edu.tw/workshop/20240624/talk2view.php?i=c010bb6d7caeb8489ac9de69f01abef0) in "[**Localization of fast radio bursts in Taiwan (2024)**](https://events.asiaa.sinica.edu.tw/workshop/20240624/index.php)", held at National Ilan University in Taiwan, from 24th to 27th June 2024.
 - date: 2024-01-31
   title: Poster
   type: Poster
-  event: 42nd Meeting of the Astronomical Society of India, IISc Bangalore
+  event: 42nd meeting of the Astronomical Society of India, IISc Bangalore
   path: https://www.astron-soc.in/asi2024/abstract_details/ASI2024_418
+  cv: Presented a [**poster**](https://www.astron-soc.in/asi2024/abstract_details/ASI2024_418) in the [**42nd meeting of the Astronomical Society of India**](https://www.astron-soc.in/asi2024), held at IISc Bangalore, and jointly organised by IISc Bangalore, ISRO, and JNP, from 31st January to 4th February 2024.
 - date: 2023-11-07
   title: Poster and lightning talk
   type: Poster
-  event: FRB 2023 (virtual)
+  event: FRB 2023 Conference (virtual)
   path: https://youtu.be/NgtJUHEfp6o
+  cv: Presented a poster and gave a [**lightning talk**](https://youtu.be/NgtJUHEfp6o) in the [**FRB 2023 Conference**](https://indico.frb2023.org/event/1/), held virtually from 7th to 20th November 2023.
 - date: 2023-10-17
   title: Participant
   type: Hackathon
   event: NSM Open Hackathon 2023, IISc Bangalore
   path: https://www.openhackathons.org/s/siteevent/a0C5e000005VZLdEAO/se000159
+  cv: Participated in the [**NSM Open Hackathon 2023**](https://www.openhackathons.org/s/siteevent/a0C5e000005VZLdEAO/se000159), held in IISc Bangalore from 17th to 20th October 2023.
 - date: 2022-09-12
   title: Participant
   type: Hackathon
   event: NSM Open Hackathon 2022, IIT Bombay
   path: https://www.openhackathons.org/s/siteevent/a0C5e000005UTR3EAO/se000142
+  cv: Participated in the [**NSM Open Hackathon 2022**](https://www.openhackathons.org/s/siteevent/a0C5e000005UTR3EAO/se000142), held in IIT Bombay from 12th to 14th September 2022.
 - date: 2019-08-19
   title: Participant
   type: School
-  event: Radio Astronomy School (RAS) 2019, NCRA-TIFR
+  event: Radio Astronomy School (RAS), NCRA-TIFR
+  cv: Participated in the **Radio Astronomy School** (**RAS**) held in NCRA-TIFR from 19th to 31st August 2019.
 - date: 2019-06-10
   title: Attendee
   type: Meeting
-  event: IPTA Meeting 2019, NCRA-TIFR
+  event: International Pulsar Timing Array (IPTA) meeting, 2019, NCRA-TIFR
+  cv: Attended the **International Pulsar Timing Array** (**IPTA**) **meeting**, **2019** held at NCRA - TIFR from 10th to 24th June 2019.

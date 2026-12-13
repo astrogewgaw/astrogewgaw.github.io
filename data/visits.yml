@@ -1,12 +1,6 @@
-- title: BURSTT team, Academia Sinica Institute of Astronomy and Astrophysics (ASIAA), Taiwan
-  url: https://www.burstt.org
-  details: Establishing a BURSTT–SPOTLIGHT collaboration, to find nearby repeating FRBs with BURSTT's wide field of view and follow them up with the GMRT's sensitivity.
-- title: Oxford e-Research Centre (OeRC), University of Oxford, UK
-  url: https://oerc.ox.ac.uk
-  details: Under the Indo-UK Technology and Skills Programme (2023 call), working on SPOTLIGHT's real-time transient search pipeline.
-- title: CRAFT team, Centre for Astrophysics and Supercomputing (CAS), Swinburne University of Technology, Australia
-  url: https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing
-  details: Establishing a collaboration between the CRAFT and SPOTLIGHT survey teams.
-- title: CRAFT team, Curtin Institute of Radio Astronomy (CIRA), Curtin University, Australia
-  url: https://research.curtin.edu.au/cira
-  details: Extending the collaboration to the CRAFT and SMART teams, on candidate optimisation, real-time image-plane searches and follow-up of repeating FRBs and pulsars.
+# Verbatim from the original CV ("International collaborative visits").
+# Typo fix: "Academic Sinica" -> "Academia Sinica".
+- text: Visited members of [**BURSTT**](https://www.burstt.org) at the **Academia Sinica Institute of Astronomy and Astrophysics** (**ASIAA**) to establish a collaboration between the **BURSTT** and **SPOTLIGHT** projects in order to find more nearby, repeating fast radio bursts using the wide field-of-view of BURSTT, and enable more effective follow-up using GMRT’s high sensitivity.
+- text: Visited the [**University of Oxford**](https://www.ox.ac.uk) as part of the **Indo-UK Technology and Skills Programme 2023 Call** to work with colleagues at the [**Oxford e-Research Centre (OeRC)**](https://oerc.ox.ac.uk) on various aspects of SPOTLIGHT’s real-time transient search pipeline.
+- text: Visited members of [**CRAFT**](https://research.curtin.edu.au/cira/our-research/science/craft-survey) at the [**Centre for Astrophysics and Supercomputing (CAS)**](https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing) at the [**Swinburne University of Technology**](https://www.swinburne.edu.au) to establish a collaboration between the **CRAFT** and **SPOTLIGHT** survey teams.
+- text: Visited members of [**CRAFT**](https://research.curtin.edu.au/cira/our-research/science/craft-survey) at the [**Curtin Institute of Radio Astronomy (CIRA)**](https://research.curtin.edu.au/cira) in order to further establish a collaboration with the **CRAFT** and **SMART** survey teams, with a focus on various aspects of SPOTLIGHT’s real-time transient search pipeline (such as candidate optimisation), real-time image-based searches for radio transients, and effective follow-up of repeating FRBs and pulsars detected by the respective surveys.
