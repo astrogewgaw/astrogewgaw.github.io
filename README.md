@@ -17,7 +17,7 @@ Lists live in `data/` and are shared by the listing pages and the CV, so each it
 | `data/publications.yml` | Publications, CV | **Generated**: don't edit by hand (see below) |
 | `data/talks.yml` | Talks, CV | Talks, posters, organised schools and meetings, grouped in the CV by `type` |
 | `data/software.yml` | Software, CV | Packages and pipelines |
-| `data/education.yml`, `experience.yml`, `visits.yml`, `positions.yml`, `proposals.yml`, `students.yml` | CV | The other CV sections |
+| `data/education.yml`, `experience.yml`, `visits.yml`, `positions.yml`, `proposals.yml`, `students.yml` | CV | The other CV sections, verbatim |
 
 Strings in these files are Markdown, so links, `*italics*` and `**bold**` work.
 
@@ -31,11 +31,20 @@ python scripts/publications.py   # needs pandoc and PyYAML
 
 ## CV
 
-`cv.qmd` renders twice: to `cv.html`, a page on the site, and to `cv.pdf`, built with Typst. Its list sections come from `data/` through the `{{< cv ... >}}` shortcode in `_extensions/cv/`, which also holds the PDF template (`typst-template.typ`) and the bundled fonts. On the web, the entry styles live in `theme.scss`.
+The CV comes in two forms, built from the same text:
 
-- **Preview** the PDF with `quarto preview cv.qmd --to cv-typst`; render both with `quarto render cv.qmd`.
-- **Last updated:** the date in the CV is the date it was built.
-- **Old URL:** after each full render, `scripts/copy-cv.ts` copies `cv.pdf` to `files/CV.pdf`, so the old URL still works.
+| File | Output | Contents |
+|---|---|---|
+| `cv.qmd` | `cv.html` (the CV page) and `cv.pdf` | The full CV, in its original wording |
+| `cv-short.qmd` | `cv-short.pdf` | A compact selection of the same text |
+
+Both share their header (name and contact lines) through `_cv.yml`. Their list sections come from `data/` through the `{{< cv ... >}}` shortcode in `_extensions/cv/`, which also holds the PDF template (`typst-template.typ`) and the bundled fonts.
+
+- **Picking the form:** each document's `cv-form` setting (`long` or `short`) tells the shortcode which form to render. The short form never rewords anything; it only leaves things out.
+- **What the short form includes:** entries marked `short: true` in the data files, in full. Talks and proposals as PI are listed one per line. Visits, co-I proposals, mentoring and events attended are left out.
+- **Previewing:** `quarto preview cv.qmd --to cv-typst` shows the full PDF, and `quarto preview cv-short.qmd` the short one.
+- **Last updated:** the date printed in the CV is the build date.
+- **Old URL:** after each full render, `scripts/copy-cv.ts` copies `cv.pdf` (the full CV) to `files/CV.pdf`, so the old URL keeps working.
 
 ## Deployment
 
