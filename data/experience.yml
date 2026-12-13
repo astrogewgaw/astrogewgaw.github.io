@@ -1,0 +1,40 @@
+- title: "Doctoral thesis: An Efficient Probe for the High Time Resolution Universe with the GMRT"
+  org: NCRA-TIFR, Pune
+  date: Aug 2023 – present
+  url: https://spotlight.ncra.tifr.res.in
+  details: >-
+    Centred on [SPOTLIGHT](https://spotlight.ncra.tifr.res.in), the GMRT's flagship 24/7 commensal survey
+    for fast radio bursts (FRBs) and pulsars, which is expected to detect and localise more than 300 FRBs
+    over 3 years across 300–1460 MHz. My thesis covers (1) building and testing the multi-beam, real-time
+    transient detection pipeline, (2) optimising feature extraction and ML/DL-based candidate
+    classification, and (3) studying hyperactive repeating FRBs, both known ones and those SPOTLIGHT
+    discovers. Expected completion: March 2027.
+- title: "Master's thesis: Hydrogen-bonding interactions of astrochemically relevant molecules"
+  org: BITS Pilani
+  date: Jan – Apr 2020
+  details: >-
+    Studied water and hydrogen-sulphide complexes of the interstellar amino-acid precursors
+    aminoacetonitrile (NH~2~CH~2~CN) and hydroxyacetonitrile (HOCH~2~CN), proton-relay isomerisation
+    mechanisms, and alternative routes to amino acids in interstellar environments.
+- title: "Bachelor's thesis: An FFA-based pulsar search pipeline for the GHRSS survey"
+  org: NCRA-TIFR, Pune
+  date: Aug – Dec 2019
+  details: >-
+    Built [`ffapipe`](https://github.com/GHRSS/ffapipe), an automated Fast Folding Algorithm pipeline that
+    searches [GHRSS](http://www.ncra.tifr.res.in/~bhaswati/GHRSS.html) survey data for long-period
+    pulsars. It has processed thousands of GB of data and led to the discovery of 6 pulsars
+    ([Singh et al. 2022](https://arxiv.org/abs/2206.00427); [Singh et al. 2023](https://arxiv.org/abs/2210.16650)).
+- title: "Visiting Students' Research Programme: FFT vs FFA pulsar searches"
+  org: NCRA-TIFR, Pune
+  date: May – Jul 2019
+  details: >-
+    Compared [PRESTO](https://github.com/scottransom/presto) (FFT periodicity search) with
+    [riptide](https://github.com/v-morello/riptide/) (FFA) on simulated data, showing that the FFA is
+    more sensitive to long-period (*P* > 100 ms) pulsars.
+- title: "Design project: NASA Radio Jove telescope"
+  org: BITS Pilani
+  date: Aug 2016 – Mar 2019
+  details: >-
+    Led the team that built BITS Pilani's first working radio telescope as part of NASA's Radio Jove
+    project: a dual-dipole array with a 100 kHz band at 20.1 MHz, for decametric emission from Jupiter
+    and the Sun. It is still used to teach students the basics of radio astronomy.
