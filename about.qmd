@@ -55,7 +55,7 @@ I am a core member of the SPOTLIGHT and [GHRSS](http://www.ncra.tifr.res.in/~bha
 
 ## Education
 
-- **PhD**, NCRA-TIFR (2023–present)
-- **M.Sc. Physics**, Savitribai Phule Pune University (2021)
-- **M.Sc. (Hons.) Chemistry**, BITS Pilani (2020)
-- **B.E. (Hons.) Electrical and Electronics Engineering**, BITS Pilani (2020)
+| **PhD**, NCRA-TIFR (2023–present)
+| **M.Sc. Physics**, Savitribai Phule Pune University (2021)
+| **M.Sc. (Hons.) Chemistry**, BITS Pilani (2020)
+| **B.E. (Hons.) Electrical and Electronics Engineering**, BITS Pilani (2020)
