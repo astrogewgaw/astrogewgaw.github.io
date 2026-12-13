@@ -4,7 +4,7 @@ title-block-banner: true
 date-format: "MMM YYYY"
 listing:
   contents:
-    - talks.yml
+    - data/talks.yml
   type: table
   page-size: 50
   sort: "date desc"

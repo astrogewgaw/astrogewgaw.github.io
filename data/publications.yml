@@ -2,18 +2,24 @@
 - id: das_spotlight_2026
   title: 'The SPOTLIGHT Pulsar Search Pipeline: A GPU-Accelerated FFT Approach'
   authors: J. Das, J. Roy, N. P. Deo, K. Adámek, W. Armour, … **U. Panda** et al.
+  authors-cv: J. Das, J. Roy, N. P. Deo, … **U. Panda** et al.
+  kind: preprint
   date: '2026-07-01'
   container-title: arXiv (preprint)
   path: https://arxiv.org/abs/2607.08854
 - id: panda_spotlight_2026
   title: The SPOTLIGHT Multibeam Real-Time Transient Detection System
   authors: '**U. Panda**, J. Roy, K. Bane, C. Dudeja, S. Gajendran et al.'
+  authors-cv: '**U. Panda**, J. Roy, K. Bane et al.'
+  kind: preprint
   date: '2026-06-01'
   container-title: arXiv (preprint)
   path: https://arxiv.org/abs/2606.27262
 - id: panda_detection_2026
   title: Detection of a PRS at 650 MHz associated with repeating FRB 20251229A using the uGMRT
   authors: '**U. Panda**, J. Das, S. Kudale, S. Gajendran, C. Dudeja et al.'
+  authors-cv: '**U. Panda**, J. Das, S. Kudale, S. Gajendran, C. Dudeja, K. Bane, J. Roy'
+  kind: atel
   date: '2026-03-01'
   container-title: The Astronomer’s Telegram
   path: https://www.astronomerstelegram.org/?read=17723
@@ -21,6 +27,8 @@
 - id: panda_detection_2025
   title: Detection of bright burst at 650 MHz from repeating FRB 20251130A using the uGMRT
   authors: '**U. Panda**, C. Dudeja, K. Bane, S. Gajendran, J. Roy'
+  authors-cv: '**U. Panda**, C. Dudeja, K. Bane, S. Gajendran, J. Roy'
+  kind: atel
   date: '2025-12-01'
   container-title: The Astronomer’s Telegram
   path: https://www.astronomerstelegram.org/?read=17557
@@ -28,6 +36,8 @@
 - id: panda_low-frequency_2025
   title: Low-frequency, Wideband Study of an Active Repeater, FRB 20240114A, with the GMRT
   authors: '**U. Panda**, J. Roy, S. Bhattacharyya, C. Dudeja, S. Kudale'
+  authors-cv: '**U. Panda**, J. Roy, S. Bhattacharyya, C. Dudeja, S. Kudale'
+  kind: refereed
   date: '2025-08-01'
   container-title: The Astrophysical Journal
   path: https://doi.org/10.3847/1538-4357/adeb74
@@ -35,12 +45,16 @@
 - id: panda_multibeam_2024
   title: A multi-beam FRB detection pipeline with real-time injection for the SPOTLIGHT
   authors: '**U. Panda**, K. Ajudiya et al.'
+  authors-cv: '**U. Panda**, K. Ajudiya et al.'
+  kind: proceedings
   date: '2024-10-01'
   container-title: URSI Regional Conference on Radio Science (URSI-RCRS 2024)
   path: https://doi.org/10.46620/URSI_RSRC24/1002GUG4053
 - id: kumar_gmrt_2024
   title: GMRT detection of high activity from FRB 20240619D at 650 MHz
   authors: A. Kumar, **U. Panda**, Y. Bhusare, Y. Maan, J. Roy et al.
+  authors-cv: A. Kumar, **U. Panda**, Y. Bhusare, Y. Maan, J. Roy, S. Bhattacharyya, C. Dudeja, B. Lal
+  kind: atel
   date: '2024-07-01'
   container-title: The Astronomer’s Telegram
   path: https://ui.adsabs.harvard.edu/abs/2024ATel16745....1K
@@ -48,6 +62,8 @@
 - id: panda_detection_2024
   title: Detection of 51 bursts from the active repeater FRB 20240114A with micro-structure by the uGMRT
   authors: '**U. Panda**, S. Bhattacharyya, C. Dudeja, S. Kudale, J. Roy'
+  authors-cv: '**U. Panda**, S. Bhattacharyya, C. Dudeja, S. Kudale, J. Roy'
+  kind: atel
   date: '2024-02-01'
   container-title: The Astronomer’s Telegram
   path: https://ui.adsabs.harvard.edu/abs/2024ATel16494....1P
@@ -55,6 +71,8 @@
 - id: singh_gmrt_2023
   title: 'The GMRT High Resolution Southern Sky Survey for pulsars and transients – IV: Discovery of 4 new pulsars with an FFA search'
   authors: S. Singh, J. Roy, B. Bhattacharyya, **U. Panda**, B. W. Stappers et al.
+  authors-cv: S. Singh, J. Roy, B. Bhattacharyya, **U. Panda**, B. W. Stappers, M. A. McLaughlin
+  kind: refereed
   date: '2023-02-01'
   container-title: The Astrophysical Journal
   path: https://doi.org/10.3847/1538-4357/acb05a
@@ -62,6 +80,8 @@
 - id: singh_gmrt_2022
   title: The GMRT High Resolution Southern Sky Survey for Pulsars and Transients. III. Searching for Long-period Pulsars
   authors: S. Singh, J. Roy, **U. Panda**, B. Bhattacharyya, V. Morello et al.
+  authors-cv: S. Singh, J. Roy, **U. Panda**, B. Bhattacharyya, V. Morello, B. W. Stappers, P. S. Ray, M. A. McLaughlin
+  kind: refereed
   date: '2022-08-01'
   container-title: The Astrophysical Journal
   path: https://doi.org/10.3847/1538-4357/ac7b91
@@ -69,6 +89,8 @@
 - id: roy_search_2020
   title: Search for radio pulsations from SGR 1935+2154 with the uGMRT
   authors: J. Roy, S. Tendulkar, P. Chandra, A. Bera, S. Mondal, … **U. Panda**
+  authors-cv: J. Roy, S. Tendulkar, P. Chandra, A. Bera, S. Mondal, S. Purkayastha, **U. Panda**
+  kind: atel
   date: '2020-06-01'
   container-title: The Astronomer’s Telegram
   path: https://www.astronomerstelegram.org/?read=13778

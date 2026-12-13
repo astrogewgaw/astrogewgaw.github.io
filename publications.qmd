@@ -4,7 +4,7 @@ title-block-banner: true
 date-format: "MMM YYYY"
 listing:
   contents:
-    - publications.yml
+    - data/publications.yml
   type: table
   page-size: 20
   categories: false

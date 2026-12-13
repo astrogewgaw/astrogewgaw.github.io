@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regenerate publications.yml (the Quarto listing source) from publications.bib.
+"""Regenerate data/publications.yml (used by publications.qmd and cv.qmd) from publications.bib.
 
 Usage: python scripts/publications.py   (run from the repository root)
 
@@ -15,7 +15,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 BIB = ROOT / "publications.bib"
-OUT = ROOT / "publications.yml"
+OUT = ROOT / "data" / "publications.yml"
 MAX_AUTHORS = 5
 ME = "Panda"
 
@@ -30,7 +30,9 @@ def initials(given):
     return " ".join(p[0] + "." for p in parts if p)
 
 
-def authors(entry):
+def authors(entry, limit=MAX_AUTHORS, head=MAX_AUTHORS):
+    """Format the author list: all names if there are at most `limit`,
+    otherwise the first `head`, then my name if it was cut, then "et al."."""
     names = []
     for a in entry.get("author", []):
         if "literal" in a:
@@ -40,8 +42,8 @@ def authors(entry):
         names.append(f"**{name}**" if a.get("family") == ME else name)
     others = [n for n in names if n.lower() in {"others", "o. others"}]
     names = [n for n in names if n not in others]
-    shown = names[:MAX_AUTHORS]
-    if len(names) > MAX_AUTHORS and not any(ME in n for n in shown):
+    shown = names if len(names) <= limit else names[:head]
+    if len(names) > len(shown) and not any(ME in n for n in shown):
         mine = next((n for n in names if ME in n), None)
         if mine:
             shown.append("…")
@@ -69,6 +71,17 @@ def venue(entry):
     return strip_html(entry.get("publisher", ""))
 
 
+def kind(entry):
+    venue_ = venue(entry)
+    if "Telegram" in venue_:
+        return "atel"
+    if venue_.startswith("arXiv"):
+        return "preprint"
+    if entry.get("type") == "paper-conference":
+        return "proceedings"
+    return "refereed"
+
+
 def link(entry):
     if entry.get("DOI"):
         return f"https://doi.org/{entry['DOI']}"
@@ -88,6 +101,8 @@ def main():
             "id": e["id"],
             "title": strip_html(e.get("title")),
             "authors": authors(e),
+            "authors-cv": authors(e, limit=10, head=3),
+            "kind": kind(e),
             "date": issued(e),
             "container-title": venue(e),
             "path": link(e),
