@@ -107,8 +107,14 @@ def main():
             "container-title": venue(e),
             "path": link(e),
         }
-        if e.get("volume"):
-            item["volume"] = str(e["volume"])
+        for field in ("volume", "issue", "page"):
+            if e.get(field):
+                item[field] = str(e[field])
+        arxiv = re.match(r"https?://arxiv\.org/abs/(.+)", str(e.get("URL", "")))
+        if arxiv and item["kind"] == "preprint":
+            item["eprint"] = arxiv.group(1)
+        if str(e.get("note", "")).startswith("Submitted"):
+            item["note"] = strip_html(e["note"])
         items.append({k: v for k, v in item.items() if v})
     items.sort(key=lambda i: i.get("date", ""), reverse=True)
     OUT.write_text(
