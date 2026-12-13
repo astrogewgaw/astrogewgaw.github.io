@@ -1,0 +1,6 @@
+---
+title: Page not found
+toc: false
+---
+
+This gewgaw seems to have gone missing. Try the [home page](https://astrogewgaw.com/) or the [blog](https://astrogewgaw.com/blog/), or use the search above.
