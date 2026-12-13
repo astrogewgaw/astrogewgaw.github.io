@@ -1,0 +1,54 @@
+---
+title: Research
+title-block-banner: true
+---
+
+## PhD thesis: an efficient probe for the high time resolution Universe with the GMRT
+
+*NCRA-TIFR · August 2023 to present (expected March 2027)*
+
+My thesis centres on **SPOTLIGHT**, the [*Survey for sPoradic radiO bursTs via a commensaL multIbeam GPU-powered HPC at the GMRT*](https://spotlight.ncra.tifr.res.in). It is one of the GMRT's flagship projects: a 24/7 commensal survey for fast radio bursts (FRBs) and pulsars.
+
+FRBs are among the brightest coherent radio emitters in the Universe, flashing for just milliseconds. Each burst carries an imprint of the plasma it crossed on its way to us, so FRBs can probe the ionisation, density and magnetic fields of matter on cosmological scales. SPOTLIGHT uses the GMRT's sensitivity and wide low-frequency coverage (300–1460 MHz). Over three years of science operations, it is expected to detect and localise more than 300 FRBs.
+
+My thesis focuses on three parts of the project:
+
+1. building and testing the **multi-beam, real-time transient detection pipeline**;
+2. optimising **feature extraction** and **ML/DL-based candidate classification**;
+3. studying **hyperactive repeating FRBs**, both those known today and those SPOTLIGHT will discover.
+
+## Earlier projects
+
+### Building an FFA-based pulsar search pipeline for the GHRSS survey
+
+*Bachelor's thesis · NCRA-TIFR · August to December 2019*
+
+I built [`ffapipe`](https://github.com/GHRSS/ffapipe), an automated pipeline that searches data from the [GMRT High Resolution Southern Sky (GHRSS) survey](http://www.ncra.tifr.res.in/~bhaswati/GHRSS.html) for long-period pulsars, using the Fast Folding Algorithm (FFA). It has processed thousands of gigabytes of survey data and led directly to the discovery of six pulsars. They are reported in [Singh et al. (2022)](https://arxiv.org/abs/2206.00427) and [Singh et al. (2023)](https://arxiv.org/abs/2210.16650).
+
+### Comparing FFT and FFA pulsar searches
+
+*Visiting Students' Research Programme · NCRA-TIFR · May to July 2019*
+
+Most pulsar surveys use FFT-based periodicity searches, which are biased against long-period pulsars (*P* > 100 ms). The FFA searches in the time domain instead, by folding the time series. Using simulated data, I compared [PRESTO](https://github.com/scottransom/presto) (FFT) with [riptide](https://github.com/v-morello/riptide/) (FFA). The FFA proved superior for long-period pulsars.
+
+### Hydrogen bonding in astrochemically relevant molecules
+
+*Master's thesis (Chemistry) · BITS Pilani · January to April 2020*
+
+I studied the water complexes of two amino-acid precursors known to exist in the interstellar medium, aminoacetonitrile (NH~2~CH~2~CN) and hydroxyacetonitrile (HOCH~2~CN), and compared them with the corresponding hydrogen sulphide complexes. I also looked at proton-relay mechanisms that could isomerise these molecules, and at alternative routes by which they could form amino acids in interstellar environments.
+
+### NASA Radio Jove telescope
+
+*Design project · BITS Pilani · August 2016 to March 2019*
+
+I led the team that built BITS Pilani's first working radio telescope, as part of NASA's Radio Jove project. The telescope is a dual-dipole array with a 100 kHz band centred on 20.1 MHz, tuned for decametric emission from Jupiter and the Sun. It has since helped many students at BITS learn the basics of radio astronomy.
+
+## Collaborations
+
+- **SPOTLIGHT**: member of the development and science teams (2023–present). I created and manage the project's [GitHub organisation](https://github.com/nsmspotlight).
+- **GHRSS survey**: member (2020–present). I created and manage the survey's [GitHub organisation](https://github.com/GHRSS).
+- **[BURSTT](https://www.burstt.org)**, at ASIAA, Taiwan: a visit to set up a collaboration with SPOTLIGHT. BURSTT's wide field of view can find nearby repeating FRBs, and the GMRT's sensitivity can follow them up.
+- **[Oxford e-Research Centre](https://oerc.ox.ac.uk)**: a visit under the Indo-UK Technology and Skills Programme (2023 call), working on SPOTLIGHT's real-time transient search pipeline.
+- **[CRAFT](https://research.curtin.edu.au/cira/our-research/science/craft-survey)**:
+  - a visit to [CAS, Swinburne](https://www.swinburne.edu.au/research/centres-groups-clinics/centre-for-astrophysics-supercomputing), to set up a collaboration between the CRAFT and SPOTLIGHT teams;
+  - a visit to [CIRA, Curtin](https://research.curtin.edu.au/cira), extending it to the SMART survey. Topics included candidate optimisation, real-time image-plane searches and follow-up of repeaters.
