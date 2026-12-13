@@ -2,32 +2,60 @@
 title: "About"
 from: markdown+emoji
 image: avatar.jpg
+toc: false
 about:
   template: jolla
   links:
     - text: "{{< fa envelope >}}"
       href: mailto:ujjwalpanda97@gmail.com
+      aria-label: Email
+
+    - text: "{{< fa building-columns >}}"
+      href: https://www.ncra.tifr.res.in/people/369
+      aria-label: Institute page
+
+    - text: "{{< fa file-pdf >}}"
+      href: files/CV.pdf
+      aria-label: CV
 
     - text: "{{< fa brands orcid >}}"
       href: https://orcid.org/0000-0002-2441-4174
+      aria-label: ORCID
 
     - text: "{{< fa brands google-scholar >}}"
       href: https://scholar.google.fr/citations?user=XFHG59AAAAAJ
+      aria-label: Google Scholar
 
     - text: "{{< fa brands github >}}"
-      href: https://github.com/astrogegaw
+      href: https://github.com/astrogewgaw
+      aria-label: GitHub
 
     - text: "{{< fa brands bluesky >}}"
       href: https://bsky.app/profile/astrogewgaw.bsky.social
+      aria-label: Bluesky
 
     - text: "{{< fa brands facebook >}}"
       href: https://www.facebook.com/astrogewgaw
+      aria-label: Facebook
 
     - text: "{{< fa brands instagram >}}"
       href: https://www.instagram.com/astrogewgaw
+      aria-label: Instagram
 
     - text: "{{< fa brands twitter >}}"
       href: https://twitter.com/astrogewgaw
+      aria-label: Twitter
 ---
 
-I am a graduate student at the National Centre for Radio Astrophysics (NCRA), in Pune, Maharashtra, India.
+I am a PhD researcher at the [National Centre for Radio Astrophysics](https://www.ncra.tifr.res.in) (NCRA-TIFR) in Pune, India, working on **fast radio bursts** (FRBs) and **pulsars**.
+
+Most of my work is software for time-domain radio astronomy, built on high-performance computing and machine learning. I have designed and deployed more than ten packages and pipelines, in Python, C and C++. They run around the clock at the [GMRT](https://www.gmrt.ncra.tifr.res.in), where they power commensal FRB searches with [SPOTLIGHT](https://spotlight.ncra.tifr.res.in) and the analysis of newly discovered FRBs and pulsars.
+
+I am a core member of the SPOTLIGHT and [GHRSS](http://www.ncra.tifr.res.in/~bhaswati/GHRSS.html) survey teams, in both scientific and technical roles. Pipelines I built have led to the discovery of six pulsars. More on my [research](research.qmd), [publications](publications.qmd) and [software](software.qmd).
+
+## Education
+
+- **PhD**, NCRA-TIFR (2023–present)
+- **M.Sc. Physics**, Savitribai Phule Pune University (2021)
+- **M.Sc. (Hons.) Chemistry**, BITS Pilani (2020)
+- **B.E. (Hons.) Electrical and Electronics Engineering**, BITS Pilani (2020)

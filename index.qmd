@@ -1,6 +1,5 @@
 ---
 toc: false
-freeze: true
 sidebar: false
 comments: false
 from: markdown+emoji
@@ -11,3 +10,5 @@ from: markdown+emoji
   <dd><i>noun</i>: A showy trifle.</dd>
   <dd>Example: <i>He had a shelf devoted just to gewgaws featuring his favorite team's mascot.</i></dd>
 </dl>
+
+Hi, I'm **Ujjwal Panda**, a radio astronomer at [NCRA-TIFR](https://www.ncra.tifr.res.in) who chases fast radio bursts and pulsars with the [GMRT](https://www.gmrt.ncra.tifr.res.in). Read more [about me](about.qmd) and my [research](research.qmd), or head to the [blog](https://astrogewgaw.com/blog/).
