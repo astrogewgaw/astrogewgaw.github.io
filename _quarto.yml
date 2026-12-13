@@ -2,8 +2,9 @@ project:
   type: website
   resources:
     - CNAME
-    - files/
     - post/
+  post-render:
+    - scripts/copy-cv.ts
   render:
     - "*.qmd"
 
@@ -31,7 +32,7 @@ website:
         href: https://astrogewgaw.com/blog/
     right:
       - text: CV
-        href: files/CV.pdf
+        file: cv.qmd
   search:
     type: overlay
     location: navbar

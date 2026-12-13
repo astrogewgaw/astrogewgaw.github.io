@@ -3,6 +3,8 @@ title: Research
 title-block-banner: true
 ---
 
+The full record of my work, including talks, observing proposals and mentoring, is in my [CV](cv.qmd).
+
 ## PhD thesis: an efficient probe for the high time resolution Universe with the GMRT
 
 *NCRA-TIFR · August 2023 to present (expected March 2027)*
