@@ -1,28 +1,44 @@
 project:
   type: website
+  resources:
+    - CNAME
+    - files/
+    - post/
+  render:
+    - "*.qmd"
 
 website:
   title: astrogewgaw
-
+  site-url: https://astrogewgaw.com
+  repo-url: https://github.com/astrogewgaw/astrogewgaw.github.io
   open-graph: true
   twitter-card: true
   page-navigation: true
-  site-url: https://astrogewgaw.com
-  repo-url: https://github.com/astrogewgaw/www
 
   navbar:
     left:
       - text: About
         file: about.qmd
+      - text: Research
+        file: research.qmd
       - text: Publications
         file: publications.qmd
+      - text: Software
+        file: software.qmd
+      - text: Talks
+        file: talks.qmd
+      - text: Blog
+        href: https://astrogewgaw.com/blog/
+    right:
+      - text: CV
+        href: files/CV.pdf
   search:
     type: overlay
     location: navbar
   page-footer:
     border: false
     left: "Published with [Quarto](https://quarto.org/) v<?quarto.version?>"
-    right: "© 2025 [Ujjwal Panda](/about) | [MIT License](https://www.astrogewgaw.com/license)"
+    right: "© <?year?> [Ujjwal Panda](/about.html) | [MIT License](/license.html)"
 
 format:
   html:
