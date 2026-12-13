@@ -1,0 +1,101 @@
+---
+title: Curriculum vitae
+title-block-banner: true
+date: today
+date-format: "D MMMM YYYY"
+language:
+  title-block-published: "Last updated"
+toc: true
+toc-depth: 1
+cv:
+  name: Ujjwal Panda
+  tagline: PhD researcher · fast radio bursts, pulsars and real-time software for radio astronomy
+  contacts:
+    - "[upanda@ncra.tifr.res.in](mailto:upanda@ncra.tifr.res.in)"
+    - "[ujjwalpanda97@gmail.com](mailto:ujjwalpanda97@gmail.com)"
+    - "[astrogewgaw.com](https://astrogewgaw.com)"
+    - "[github.com/astrogewgaw](https://github.com/astrogewgaw)"
+    - "[ORCID](https://orcid.org/0000-0002-2441-4174)"
+    - "[NCRA-TIFR](https://www.ncra.tifr.res.in/people/369)"
+format:
+  html: default
+  cv-typst:
+    output-file: cv.pdf
+format-links: false
+---
+
+::: {.content-visible when-format="html"}
+[{{< fa file-pdf >}} Download as PDF](cv.pdf){.btn .btn-outline-light .cv-download}
+:::
+
+# Summary
+
+I am a PhD researcher with over three years of experience in fast radio burst (FRB) and pulsar science, specialising in software for time-domain astronomy built on high-performance computing and machine learning. I have designed and deployed more than ten software packages and pipelines in Python, C and C++. They run around the clock at the GMRT, enabling commensal FRB searches with SPOTLIGHT and the detailed analysis of newly discovered FRBs and pulsars. As a core member of the SPOTLIGHT and GHRSS survey teams, I have worked in both scientific and technical roles; my pipelines have led to the discovery of six pulsars and three peer-reviewed publications.
+
+# Education
+
+{{< cv education >}}
+
+# Research experience
+
+{{< cv experience >}}
+
+# Publications
+
+## Refereed journal articles
+
+{{< cv publications kind=refereed >}}
+
+## Preprints
+
+{{< cv publications kind=preprint >}}
+
+## Conference proceedings
+
+{{< cv publications kind=proceedings >}}
+
+## Astronomer's Telegrams
+
+{{< cv publications kind=atel >}}
+
+# Talks and posters
+
+{{< cv talks types="Talk,Poster" >}}
+
+# Schools and workshops organised
+
+{{< cv talks types="Organised" >}}
+
+# Observing proposals
+
+## As principal investigator
+
+{{< cv proposals role=pi >}}
+
+## As co-investigator
+
+{{< cv proposals role=coi >}}
+
+# Software
+
+Languages: Python, C, C++, Julia, Go, Rust, MATLAB and Bash. Packages and pipelines I have written:
+
+{{< cv software >}}
+
+# Collaborative visits
+
+{{< cv visits >}}
+
+# Mentoring
+
+Students I helped supervise during their projects at NCRA-TIFR with Prof. Jayanta Roy:
+
+{{< cv students >}}
+
+# Positions of responsibility
+
+{{< cv positions >}}
+
+# Schools, hackathons and meetings attended
+
+{{< cv talks types="Hackathon,School,Meeting" >}}
