@@ -1,0 +1,44 @@
+- title: aamulti / aa.single
+  description: The SPOTLIGHT multibeam real-time transient detection system's search stage, processing 640 beams on 32 NVIDIA A100 GPUs (plus a single-beam variant).
+  categories: [SPOTLIGHT, FRBs, GPU]
+  path: https://github.com/nsmspotlight/aamulti
+- title: spltpipe / splt.single
+  description: The second, asynchronous stage of SPOTLIGHT's real-time transient detection system (plus a single-beam variant).
+  categories: [SPOTLIGHT, FRBs]
+  path: https://github.com/nsmspotlight/spltpipe
+- title: ffapipe
+  description: An FFA-based slow-pulsar search pipeline for the GHRSS survey. Running since 2019; six pulsar discoveries.
+  categories: [GHRSS, Pulsars]
+  path: https://github.com/GHRSS/ffapipe
+- title: ver0
+  description: A fully automated offline FRB search pipeline that processed all SPOTLIGHT data in GTAC cycles 47 and 48.
+  categories: [SPOTLIGHT, FRBs]
+  path: https://github.com/nsmspotlight/ver0
+- title: xtract2fil
+  description: Extracts SIGPROC filterbank files from SPOTLIGHT's raw data.
+  categories: [SPOTLIGHT, Python]
+  path: https://github.com/nsmspotlight/xtract2fil
+- title: shazam
+  description: A Python package and C/C++ library for attaching to SPOTLIGHT's ring buffers. Used in the real-time pipeline.
+  categories: [SPOTLIGHT, Python, C/C++]
+  path: https://github.com/astrogewgaw/shazam
+- title: scarab
+  description: FRB burst analysis. Used to measure the 167 bursts in Panda et al. (2025).
+  categories: [FRBs, Python]
+  path: https://github.com/astrogewgaw/scarab
+- title: candies
+  description: Fast feature generation for FRB candidate classification. Used in SPOTLIGHT's real-time pipeline.
+  categories: [FRBs, Python, ML]
+  path: https://github.com/astrogewgaw/candies
+- title: gmrtetc
+  description: The GMRT Exposure Time Calculator, as a Python package.
+  categories: [GMRT, Python]
+  path: https://github.com/astrogewgaw/gmrtetc
+- title: priwo
+  description: Read and write pulsar and FRB data in many formats.
+  categories: [Pulsars, FRBs, Python]
+  path: https://github.com/astrogewgaw/priwo
+- title: epndb
+  description: Python access to the EPN Database of Pulsar Profiles.
+  categories: [Pulsars, Python]
+  path: https://github.com/astrogewgaw/epndb

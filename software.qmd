@@ -1,0 +1,14 @@
+---
+title: Software
+title-block-banner: true
+listing:
+  contents:
+    - software.yml
+  type: grid
+  grid-columns: 3
+  categories: true
+  sort: false
+  fields: [title, description, categories]
+---
+
+Packages and pipelines I have written, mostly in Python, C and C++. Most of the SPOTLIGHT and GHRSS code lives in the [nsmspotlight](https://github.com/nsmspotlight) and [GHRSS](https://github.com/GHRSS) organisations; everything else is on [my GitHub](https://github.com/astrogewgaw).
