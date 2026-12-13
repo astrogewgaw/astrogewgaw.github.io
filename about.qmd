@@ -1,0 +1,33 @@
+---
+title: "About"
+from: markdown+emoji
+image: avatar.jpg
+about:
+  template: jolla
+  links:
+    - text: "{{< fa envelope >}}"
+      href: mailto:ujjwalpanda97@gmail.com
+
+    - text: "{{< fa brands orcid >}}"
+      href: https://orcid.org/0000-0002-2441-4174
+
+    - text: "{{< fa brands google-scholar >}}"
+      href: https://scholar.google.fr/citations?user=XFHG59AAAAAJ
+
+    - text: "{{< fa brands github >}}"
+      href: https://github.com/astrogegaw
+
+    - text: "{{< fa brands bluesky >}}"
+      href: https://bsky.app/profile/astrogewgaw.bsky.social
+
+    - text: "{{< fa brands facebook >}}"
+      href: https://www.facebook.com/astrogewgaw
+
+    - text: "{{< fa brands instagram >}}"
+      href: https://www.instagram.com/astrogewgaw
+
+    - text: "{{< fa brands twitter >}}"
+      href: https://twitter.com/astrogewgaw
+---
+
+I am a graduate student at the National Centre for Radio Astrophysics (NCRA), in Pune, Maharashtra, India.

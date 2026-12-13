@@ -1,0 +1,21 @@
+/*-- scss:defaults --*/
+
+@import url("https://fonts.googleapis.com/css2?family=Lora:ital@1&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Reddit+Sans:ital,wght@0,200..900;1,200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&family=Roboto+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+$headings-font-family: "Lora", sans-serif !default;
+$font-family-sans-serif: "Reddit Sans", sans-serif !default;
+$font-family-monospace: "JetBrains Mono", sans-serif !default;
+
+$body-bg: #2e2e2e !default;
+$body-color: #ffffff !default;
+$navbar-bg: $body-bg !default;
+$link-shade-percentage: 15% !default;
+$headings-color: $body-color !default;
+$card-border-color: $body-color !default;
+$code-bg: lighten($body-bg, 10%) !default;
+$code-block-bg: lighten($body-bg, 3%) !default;
+$link-color: darken($body-color, 30%) !default;
+$code-color: darken($body-color, 10%) !default;
+$link-hover-color: shift-color($link-color, $link-shade-percentage) !default;

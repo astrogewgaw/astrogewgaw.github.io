@@ -1,0 +1,37 @@
+project:
+  type: website
+
+website:
+  title: astrogewgaw
+
+  open-graph: true
+  twitter-card: true
+  page-navigation: true
+  site-url: https://astrogewgaw.com
+  repo-url: https://github.com/astrogewgaw/www
+
+  navbar:
+    left:
+      - text: About
+        file: about.qmd
+      - text: Publications
+        file: publications.qmd
+  search:
+    type: overlay
+    location: navbar
+  page-footer:
+    border: false
+    left: "Published with [Quarto](https://quarto.org/) v<?quarto.version?>"
+    right: "© 2025 [Ujjwal Panda](/about) | [MIT License](https://www.astrogewgaw.com/license)"
+
+format:
+  html:
+    toc: true
+    theme: theme.scss
+    highlight-style: monokai
+
+filters:
+  - version.lua
+
+execute:
+  freeze: auto

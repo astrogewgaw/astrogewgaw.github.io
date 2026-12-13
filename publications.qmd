@@ -1,0 +1,18 @@
+---
+title: Publications
+title-block-banner: true
+date-format: "MMMM D, YYYY"
+listing:
+  contents:
+    - publications.yml
+  type: table
+  page-size: 10
+  categories: false
+  sort: 'issued desc'
+  filter-ui: [issued, title, container-title]
+  sort-ui: [issued, title, container-title]
+  fields: [issued, title, container-title]
+  field-display-names:
+    issued: Issued
+    container-title: Journal
+---

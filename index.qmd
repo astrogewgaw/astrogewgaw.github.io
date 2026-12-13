@@ -1,0 +1,13 @@
+---
+toc: false
+freeze: true
+sidebar: false
+comments: false
+from: markdown+emoji
+---
+
+<dl>
+  <dt><h1><b>gewgaw</b></h1></dt>
+  <dd><i>noun</i>: A showy trifle.</dd>
+  <dd>Example: <i>He had a shelf devoted just to gewgaws featuring his favorite team's mascot.</i></dd>
+</dl>
