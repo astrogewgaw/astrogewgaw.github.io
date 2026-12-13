@@ -1,18 +1,21 @@
 ---
 title: Publications
 title-block-banner: true
-date-format: "MMMM D, YYYY"
+date-format: "MMM YYYY"
 listing:
   contents:
     - publications.yml
   type: table
-  page-size: 10
+  page-size: 20
   categories: false
-  sort: 'issued desc'
-  filter-ui: [issued, title, container-title]
-  sort-ui: [issued, title, container-title]
-  fields: [issued, title, container-title]
+  sort: "date desc"
+  filter-ui: [title, authors, container-title]
+  sort-ui: [date, title, container-title]
+  fields: [date, title, authors, container-title]
   field-display-names:
-    issued: Issued
-    container-title: Journal
+    date: Date
+    authors: Authors
+    container-title: Venue
 ---
+
+Also on [NASA ADS](https://ui.adsabs.harvard.edu/search/q=author%3A%22Panda%2C%20Ujjwal%22&sort=date%20desc%2C%20bibcode%20desc), [ORCID](https://orcid.org/0000-0002-2441-4174) and [Google Scholar](https://scholar.google.fr/citations?user=XFHG59AAAAAJ). The full list is in my [CV](files/CV.pdf).
