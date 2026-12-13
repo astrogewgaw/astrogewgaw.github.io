@@ -19,3 +19,45 @@ $code-block-bg: lighten($body-bg, 3%) !default;
 $link-color: darken($body-color, 30%) !default;
 $code-color: darken($body-color, 10%) !default;
 $link-hover-color: shift-color($link-color, $link-shade-percentage) !default;
+
+/*-- scss:rules --*/
+
+// CV entries rendered by the cv shortcode (_extensions/cv/cv.lua).
+.cv-section {
+  margin-bottom: 1.5rem;
+}
+
+.cv-entry {
+  display: grid;
+  grid-template-columns: 1fr 10rem;
+  column-gap: 1.5rem;
+  margin: 0.9rem 0;
+
+  .cv-body > p:first-child {
+    margin-bottom: 0.25rem;
+  }
+
+  .cv-body > p:last-child {
+    margin-bottom: 0;
+  }
+
+  .cv-date {
+    text-align: right;
+    font-size: 0.9em;
+    color: darken($body-color, 35%);
+    white-space: nowrap;
+  }
+
+  @media (max-width: 576px) {
+    grid-template-columns: 1fr;
+
+    .cv-date {
+      grid-row: 1;
+      text-align: left;
+    }
+  }
+}
+
+.cv-download {
+  margin-bottom: 1rem;
+}

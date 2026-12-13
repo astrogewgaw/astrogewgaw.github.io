@@ -1,0 +1,17 @@
+title: CV
+author: Ujjwal Panda
+version: 1.0.0
+quarto-required: ">=1.6.0"
+contributes:
+  shortcodes:
+    - cv.lua
+  formats:
+    typst:
+      papersize: a4
+      fontsize: 10pt
+      font-paths:
+        - fonts
+      template-partials:
+        - typst-template.typ
+        - typst-show.typ
+        - page.typ
