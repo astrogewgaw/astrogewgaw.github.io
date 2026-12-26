@@ -72,11 +72,14 @@
   path: https://github.com/astrogewgaw/gmrtetc
   cv: '[**gmrtetc**](https://github.com/astrogewgaw/gmrtetc): A Python package implementing GMRT’s Exposure Time Calculator. This was used to obtain flux and fluence estimates for all bursts published in [**Panda et al. 2025**](https://iopscience.iop.org/article/10.3847/1538-4357/adeb74).'
 - title: priwo
-  description: Read and write pulsar and FRB data in many formats.
+  description: Read and write pulsar and FRB data in many formats. Also ported to C++ (priwo.cpp), Rust (priwo.rs) and Julia (Priwo.jl).
   categories:
   - Pulsars
   - FRBs
   - Python
+  - C/C++
+  - Rust
+  - Julia
   path: https://github.com/astrogewgaw/priwo
   cv: '[**priwo**](https://github.com/astrogewgaw/priwo): A Python package for reading and writing pulsar and FRB data from multiple formats.'
 - title: epndb
@@ -86,3 +89,108 @@
   - Python
   path: https://github.com/astrogewgaw/epndb
   cv: '[**epndb**](https://github.com/astrogewgaw/epndb): A Python package that allows access to the [**EPN''s Database of Pulsar Profiles**](http://www.epta.eu.org/epndb).'
+- title: gmrtbeam
+  description: Create and tile GMRT beams.
+  categories:
+  - GMRT
+  - Python
+  path: https://github.com/astrogewgaw/gmrtbeam
+- title: arachne
+  description: Weave fake FRBs into live GMRT data.
+  categories:
+  - FRBs
+  - GMRT
+  - C/C++
+  path: https://github.com/astrogewgaw/arachne
+- title: caramizi
+  description: Fast bricks for building fast transient analysis software.
+  categories:
+  - FRBs
+  - C/C++
+  path: https://github.com/astrogewgaw/caramizi
+- title: sbirat
+  description: A Python package implementing the fast brute-force dedispersion algorithm of Novotný et al. (2023).
+  categories:
+  - FRBs
+  - Python
+  - C/C++
+  path: https://github.com/astrogewgaw/sbirat
+- title: Dedispersion.jl
+  description: "Dedispersion algorithms in pure Julia, one package each: direct, subband, tree, fast DM transform, Fourier-domain and rolling dedispersion, on a shared core (DedispersionBase.jl)."
+  categories:
+  - FRBs
+  - Pulsars
+  - Julia
+  path: https://github.com/astrogewgaw/Dedispersion.jl
+- title: EpochFolding.jl
+  description: Epoch folding, in Julia.
+  categories:
+  - Pulsars
+  - Julia
+  path: https://github.com/astrogewgaw/EpochFolding.jl
+- title: SIGPROCFiles.jl
+  description: I/O for SIGPROC filterbank and time series files, in Julia.
+  categories:
+  - Pulsars
+  - FRBs
+  - Julia
+  path: https://github.com/astrogewgaw/SIGPROCFiles.jl
+- title: PRESTOFiles.jl
+  description: Read and write PRESTO's data files, in Julia.
+  categories:
+  - Pulsars
+  - Julia
+  path: https://github.com/astrogewgaw/PRESTOFiles.jl
+- title: TimeDomainRadioData.jl
+  description: "Shared containers for time-domain radio data: dynamic spectra, time series, DM transforms, folded cubes and pulse profiles."
+  categories:
+  - Julia
+  path: https://github.com/astrogewgaw/TimeDomainRadioData.jl
+- title: Crunch.jl
+  description: Downsampling by a real factor.
+  categories:
+  - Julia
+  path: https://github.com/astrogewgaw/Crunch.jl
+- title: PackedIntegers.jl
+  description: (Un)pack 1/2/4-bit integers from 8-bit integer data.
+  categories:
+  - Julia
+  path: https://github.com/astrogewgaw/PackedIntegers.jl
+- title: PowerLawNoise.jl
+  description: Generate power law noise, in Julia.
+  categories:
+  - Julia
+  path: https://github.com/astrogewgaw/PowerLawNoise.jl
+- title: fftfit
+  description: The FFTFIT algorithm, in Python.
+  categories:
+  - Pulsars
+  - Python
+  path: https://github.com/astrogewgaw/fftfit
+- title: pataka
+  description: Simulating cosmic fireworks!
+  categories:
+  - Python
+  path: https://github.com/astrogewgaw/pataka
+- title: grup
+  description: Fast clustering algorithms, in Python.
+  categories:
+  - Python
+  path: https://github.com/astrogewgaw/grup
+- title: pabo
+  description: Binary parsing for dummies!
+  categories:
+  - Python
+  path: https://github.com/astrogewgaw/pabo
+- title: koshka
+  description: A terminal user interface for searching catalogs of radio transients (pulsars, RRATs, FRBs, magnetars and long-period transients), offline.
+  categories:
+  - Pulsars
+  - FRBs
+  - Go
+  path: https://github.com/astrogewgaw/koshka
+- title: spacetar
+  description: Space molecules in your terminal!
+  categories:
+  - Python
+  path: https://github.com/astrogewgaw/spacetar
